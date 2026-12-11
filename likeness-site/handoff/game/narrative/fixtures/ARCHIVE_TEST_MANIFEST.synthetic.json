@@ -1,0 +1,28 @@
+{
+  "$comment": "SYNTHETIC TEST FIXTURE. NOT CANON. Placeholder lines exist only to exercise search, match cuts and hidden segments in tests. Real clip transcripts must be written by a human and pass the OVS Dialogue Law (read-aloud + independent cold read) before entering any canon manifest.",
+  "schemaVersion": 1,
+  "archive_id": "TEST_ARCHIVE_001",
+  "clips": [
+    { "id": "T01", "recorded_at": "1990-01-01T21:00", "duration_s": 20, "speaker": "SPEAKER_A",
+      "transcript": "Test line. The key is in the drawer by the bed.", "tags": ["room"],
+      "elements": [ { "id": "KEY_14", "from_s": 2, "to_s": 9, "x": 0.30, "y": 0.70 } ],
+      "effects": [ { "fact": "test_key_location" } ] },
+    { "id": "T02", "recorded_at": "1990-01-01T21:05", "duration_s": 30, "speaker": "SPEAKER_B",
+      "transcript": "Test line. I timed the swim with a stopwatch and the key stayed in my coat.",
+      "elements": [ { "id": "KEY_14", "from_s": 10, "to_s": 18, "x": 0.32, "y": 0.68 }, { "id": "STOPWATCH", "from_s": 0, "to_s": 8, "x": 0.5, "y": 0.5 } ],
+      "hidden": [ { "id": "H1", "from_s": 20, "to_s": 26, "requires": { "flag": "test_lamp_off" }, "effects": [ { "fact": "test_cut_frames_seen" }, { "var": "DARK_DRIFT", "op": "add", "value": 5 } ] } ],
+      "effects": [ { "fact": "test_stopwatch" }, { "evidence": "test_tape_b", "op": "add" } ] },
+    { "id": "T03", "recorded_at": "1990-01-01T21:10", "duration_s": 15, "speaker": "SPEAKER_A",
+      "transcript": "Test line. The key does not fit the door anymore.",
+      "elements": [ { "id": "KEY_14", "from_s": 1, "to_s": 12, "x": 0.80, "y": 0.20 } ] },
+    { "id": "T04", "recorded_at": "1990-01-01T21:15", "duration_s": 25, "speaker": "SPEAKER_B",
+      "transcript": "Test line. Dancing was the one thing never recorded.",
+      "requires": { "var": "ROOM_MEMORY", "op": ">=", "value": 30 } },
+    { "id": "T05", "recorded_at": "1990-01-01T20:55", "duration_s": 10, "speaker": "SPEAKER_A",
+      "transcript": "[no dialogue]", "tags": ["key", "silence"] },
+    { "id": "T06", "recorded_at": "1990-01-01T21:20", "duration_s": 12, "speaker": "SPEAKER_A",
+      "transcript": "Test line. Another key, another door, another key." },
+    { "id": "T07", "recorded_at": "1990-01-01T21:25", "duration_s": 12, "speaker": "SPEAKER_B",
+      "transcript": "Test line. Leave the key." }
+  ]
+}

@@ -5,11 +5,13 @@ An isolated, versioned narrative-state model for LIKENESS : THE GAME. It shares 
 | Path | What it is |
 |---|---|
 | `UE_NARRATIVE_STATE_ADAPTER_SPEC_V001.md` | Unreal adapter specification (design only; nothing compiled in UE) |
+| `INVESTIGATION_LAYER_V001.md` | **Proposed** investigation layer (2026-12-11): Witness Index (keyword search of recordings), Edit Bay (match cuts on props), The Cut (reverse scrub with the lamp off), Dellwood Loop (dense lived-in motel). Translates *Her Story*, *Immortality* and *Shenmue* into original LIKENESS mechanics |
+| `engine/archive.mjs` | Archive reference module for that layer; run-state changes go through `applyEvent()` |
 | `schema/narrative-graph.schema.json` | Node/edge schema with typed conditions and effects |
 | `schema/save.schema.json` | Save envelope v2 (run ledger + discovery ledger) |
 | `engine/narrative-engine.mjs` | Reference engine: validation, typed conditions, transactional decisions, replay, discovery, projection, save/migrate |
 | `engine/browser-store.mjs` | Browser persistence: compare-and-swap run slots, union-merged discovery, quarantine |
-| `fixtures/*.json` | Chapters derived from Tape 03 Bible V.002 §09, §11 and §15, plus golden playthroughs |
+| `fixtures/*.json` | Chapters derived from Tape 03 Bible V.002 §09, §11 and §15, plus golden playthroughs; `ARCHIVE_TEST_MANIFEST.synthetic.json` is a **non-canon** test fixture |
 | `tests/narrative-engine.test.mjs` | `npm run test:narrative` |
 | `browser/` | Real-browser persistence harness (`harness.html` + `persistence.qa.cjs`) |
 | `evidence/` | Recorded results |
