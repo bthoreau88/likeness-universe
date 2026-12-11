@@ -7,6 +7,7 @@ An isolated, versioned narrative-state model for LIKENESS : THE GAME. It shares 
 | `UE_NARRATIVE_STATE_ADAPTER_SPEC_V001.md` | Unreal adapter specification (design only; nothing compiled in UE) |
 | `INVESTIGATION_LAYER_V001.md` | **Proposed** investigation layer (2026-12-11): Witness Index (keyword search of recordings), Edit Bay (match cuts on props), The Cut (reverse scrub with the lamp off), Dellwood Loop (dense lived-in motel). Translates *Her Story*, *Immortality* and *Shenmue* into original LIKENESS mechanics |
 | `engine/archive.mjs` | Archive reference module for that layer; run-state changes go through `applyEvent()` |
+| `browser/deck/` | GL-25 clickable deck prototype (Witness Index, Edit Bay, The Cut with lamp + splice hint, notebook) on the synthetic fixture; `deck.qa.cjs` = 17 real-Chromium checks; evidence in `evidence/2026-12-11-gl25-deck/` |
 | `schema/narrative-graph.schema.json` | Node/edge schema with typed conditions and effects |
 | `schema/save.schema.json` | Save envelope v2 (run ledger + discovery ledger) |
 | `engine/narrative-engine.mjs` | Reference engine: validation, typed conditions, transactional decisions, replay, discovery, projection, save/migrate |
@@ -17,6 +18,9 @@ An isolated, versioned narrative-state model for LIKENESS : THE GAME. It shares 
 | `evidence/` | Recorded results |
 
 ## Run
+
+Deck prototype: `cd handoff/game/narrative && python3 -m http.server 8790`, then open `http://localhost:8790/browser/deck/`.
+
 
 Engine tests:
 

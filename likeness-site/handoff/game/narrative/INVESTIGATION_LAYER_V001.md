@@ -174,7 +174,7 @@ Proposed GAME_LANE tasks:
 |---|---|---|---|
 | GL-23 | CLOUD | Archive reference module + tests (**this PR**) | 26/26 narrative tests pass |
 | GL-24 | HUMAN | Write the IL-1 testimony script: 8–12 clips, under the Dialogue Law | Read-aloud + cold-read receipts; founder sign-off |
-| GL-25 | CLOUD | Browser prototype of the deck: search, cap and total, pause/select/match-cut, reverse scrub, using the synthetic fixture first | Playwright evidence; no canon text |
+| GL-25 | CLOUD | Browser prototype of the deck: search, cap and total, pause/select/match-cut, reverse scrub, using the synthetic fixture first | Playwright evidence; no canon text. **Done 2026-12-11:** `browser/deck/`, 17/17 checks (`evidence/2026-12-11-gl25-deck/`) |
 | GL-26 | PC | UE: `UNarrativeArchiveAsset`, the CRT deck UI, Sequencer element export, lamp-gated Cut wired to HUSH | PIE capture of search → cut → reveal → hide |
 | GL-27 | HUMAN | Decisions D-IL-1..4 (§12) | Decision receipt |
 
