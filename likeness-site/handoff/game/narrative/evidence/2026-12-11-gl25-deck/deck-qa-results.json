@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "browser": "chromium 153.0.8010.12",
+  "startedAt": "2026-12-11T20:56:12.753Z",
+  "finishedAt": "2026-12-11T20:56:14.941Z"
+ },
+ "passed": 17,
+ "failed": 0,
+ "results": [
+  {
+   "name": "search 'key' shows true total and earliest five, chronological",
+   "pass": true,
+   "detail": {
+    "count": "6 recordings · showing earliest 5",
+    "ids": [
+     "T05",
+     "T01",
+     "T02",
+     "T03",
+     "T06"
+    ]
+   }
+  },
+  {
+   "name": "exact vocabulary: 'keys' finds nothing",
+   "pass": true,
+   "detail": "0 recordings"
+  },
+  {
+   "name": "locked recording stays hidden even with assist",
+   "pass": true
+  },
+  {
+   "name": "after the room wakes, assist finds the locked recording",
+   "pass": true,
+   "detail": [
+    "T04"
+   ]
+  },
+  {
+   "name": "watching T01 commits its fact and fills the notebook with heard words",
+   "pass": true,
+   "detail": {
+    "facts": [
+     "test_key_location"
+    ],
+    "words": [
+     "key",
+     "drawer",
+     "bed"
+    ]
+   }
+  },
+  {
+   "name": "paused prop is selectable and cuts to the closest other recording (T01 → T02 @ 10s)",
+   "pass": true,
+   "detail": {
+    "clip": "T02",
+    "t": 10
+   }
+  },
+  {
+   "name": "lamp on: reverse over the cut shows only a jump; notebook logs it, then the house rule on the 2nd pass",
+   "pass": true,
+   "detail": {
+    "label": "— TAPE JUMPS —",
+    "entries": [
+     "T01: new words — key, drawer, bed",
+     "Cut on key 14: T01 → T02",
+     "T02: new words — timed, swim, stopwatch, stayed, coat",
+     "T02 00:20:00: the tape jumps here.",
+     "House rule 3: \"Please keep the lamp on.\" (placeholder line; NETTIE's real line is GL-24 writing)"
+    ]
+   }
+  },
+  {
+   "name": "forward scrubbing over the cut never reveals or glitches",
+   "pass": true
+  },
+  {
+   "name": "lamp off + reverse reveals the cut frames and commits them (DARK_DRIFT 5)",
+   "pass": true,
+   "detail": {
+    "label": "FRAMES NOT IN THE EDIT",
+    "drift": 5
+   }
+  },
+  {
+   "name": "THE OTHER's approach prompts hiding (HUSH stub), never combat",
+   "pass": true
+  },
+  {
+   "name": "companion projection lists only watched recordings and the revealed cut, no transcripts",
+   "pass": true,
+   "detail": {
+    "kind": "likeness.companion.archive",
+    "schemaVersion": 1,
+    "readOnly": true,
+    "clips": [
+     {
+      "id": "T01",
+      "recorded_at": "1990-01-01T21:00",
+      "speaker": "SPEAKER_A",
+      "duration_s": 20
+     },
+     {
+      "id": "T02",
+      "recorded_at": "1990-01-01T21:05",
+      "speaker": "SPEAKER_B",
+      "duration_s": 30
+     }
+    ],
+    "revealedCuts": [
+     "T02/H1"
+    ],
+    "totalClipsKnown": 2
+   }
+  },
+  {
+   "name": "the session's mixed event log (views, lamp, splice hints, cut) replays and verifies",
+   "pass": true
+  },
+  {
+   "name": "keyboard: Tab to search, type, Enter",
+   "pass": true
+  },
+  {
+   "name": "axe WCAG 2.2 AA: no serious/critical violations",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "reduced motion: tape-jump flicker animation is disabled",
+   "pass": true,
+   "detail": "none"
+  },
+  {
+   "name": "mobile 390px: no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "no page or console errors",
+   "pass": true,
+   "detail": []
+  }
+ ]
+}

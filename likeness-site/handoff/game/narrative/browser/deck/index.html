@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Deck prototype — Investigation Layer (GL-25)</title>
+<!-- PROTOTYPE ONLY. NOT CANON. Synthetic placeholder recordings. Serve handoff/game/narrative/ over http and open /browser/deck/ -->
+<style>
+:root { --bg:#0a0b0d; --fg:#e7e9ec; --muted:#9aa0a7; --accent:#e0531f; --teal:#6fc6d6; --line:rgba(255,255,255,.12); --panel:rgba(255,255,255,.04); }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
+.mono { font-family:ui-monospace, Menlo, Consolas, monospace; letter-spacing:.08em; }
+header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+header b { color:var(--accent); }
+.proto { color:var(--muted); font-size:12px; }
+main { display:grid; grid-template-columns: 300px 1fr 280px; gap:16px; padding:16px 20px; }
+@media (max-width: 980px) { main { grid-template-columns: 1fr; } }
+section { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-width:0; }
+h2 { font:600 11px/1 ui-monospace, monospace; letter-spacing:.25em; color:var(--teal); margin:0 0 10px; text-transform:uppercase; }
+input[type=search] { width:100%; padding:8px 10px; background:#000; color:var(--fg); border:1px solid var(--line); border-radius:4px; font:inherit; }
+button { font:inherit; color:var(--fg); background:#15171b; border:1px solid var(--line); border-radius:4px; padding:7px 10px; cursor:pointer; }
+button:hover:not(:disabled) { border-color:var(--teal); }
+button:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+#count { color:var(--muted); font-size:12px; min-height:1.4em; margin:8px 0; }
+#results { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+.tape { width:100%; display:grid; grid-template-columns: 52px 1fr auto; gap:8px; text-align:left; font-family:ui-monospace, monospace; font-size:13px; }
+.tape .tc, .tape .dur { color:var(--muted); }
+#screen { position:relative; aspect-ratio: 4 / 3; background:radial-gradient(ellipse at 50% 45%, #1d2a2d, #050607 75%); border-radius:18px / 14px; overflow:hidden; border:1px solid #222; }
+#screen::after { content:""; position:absolute; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 1px, transparent 1px 3px); }
+#screen.dark { background:radial-gradient(ellipse at 50% 45%, #0c1112, #020203 75%); }
+#screen.cut { box-shadow: inset 0 0 0 3px var(--accent); }
+#screen.glitch { animation: jump .18s steps(2) infinite; }
+@keyframes jump { 50% { transform: translateY(-3px); filter: contrast(1.6); } }
+#tc { position:absolute; top:10px; right:14px; color:#f2f2f2; font-size:12px; text-shadow:0 0 4px #000; z-index:2; }
+#rec { position:absolute; top:10px; left:14px; color:#ff4a3d; font-size:12px; z-index:2; }
+#cutlabel { position:absolute; top:42%; width:100%; text-align:center; color:var(--accent); font-size:13px; z-index:2; letter-spacing:.3em; }
+#sub { position:absolute; bottom:12px; left:8%; right:8%; text-align:center; background:rgba(0,0,0,.55); padding:4px 8px; z-index:2; min-height:1.6em; }
+.prop { position:absolute; transform:translate(-50%,-50%); z-index:3; padding:4px 8px; font-size:12px; background:rgba(0,0,0,.7); border-color:var(--teal); color:var(--teal); }
+.controls { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+#scrub { flex:1 1 200px; accent-color: var(--accent); }
+#nb-words { font-size:12px; color:var(--muted); word-break:break-word; }
+#nb-entries { padding-left:18px; margin:10px 0 0; font-size:13px; }
+#nb-entries li.cut { color:var(--accent); } #nb-entries li.rule { color:var(--teal); } #nb-entries li.dead { color:var(--muted); }
+#other { margin-top:12px; border:1px solid var(--accent); padding:10px; border-radius:4px; }
+.dev { margin-top:14px; padding-top:10px; border-top:1px dashed var(--line); font-size:12px; color:var(--muted); }
+@media (prefers-reduced-motion: reduce) { #screen.glitch { animation:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="mono"><b>◊ OVS</b> · ROOM 14 · DEVICE ARCHIVE</div>
+  <div class="proto mono">GL-25 PROTOTYPE · SYNTHETIC RECORDINGS · NOT CANON</div>
+</header>
+<main>
+  <section aria-labelledby="h-index">
+    <h2 id="h-index">Witness index</h2>
+    <form id="search" role="search">
+      <label class="mono proto" for="q">Search the recordings</label>
+      <input id="q" type="search" autocomplete="off" placeholder="a word you have heard…">
+      <div class="controls"><button type="submit">Search</button>
+        <label class="proto"><input id="assist" type="checkbox"> Search assist</label></div>
+    </form>
+    <div id="count" class="mono" aria-live="polite"></div>
+    <ul id="results"></ul>
+  </section>
+
+  <section aria-labelledby="h-deck">
+    <h2 id="h-deck">Edit bay</h2>
+    <div id="screen" role="img" aria-label="Playback screen">
+      <span id="rec" class="mono">● PLAY</span><span id="tc" class="mono"></span>
+      <div id="cutlabel" class="mono" aria-live="polite"></div>
+      <div id="sub" aria-live="off"></div>
+    </div>
+    <div class="controls">
+      <button id="rev" type="button">◀◀ Reverse</button>
+      <button id="play" type="button">▶ Play</button>
+      <input id="scrub" type="range" min="0" max="10" step="0.25" value="0" aria-label="Scrub">
+    </div>
+    <p class="proto">Pause, then pick a prop on screen to cut to another recording of it. Space = play/pause · R = reverse.</p>
+  </section>
+
+  <section aria-labelledby="h-room">
+    <h2 id="h-room">Room 14</h2>
+    <div class="controls"><button id="lamp" type="button" aria-pressed="true">Lamp: ON</button></div>
+    <p id="room" class="proto"></p>
+    <div id="other" hidden role="alert"><p>A key turns in the door.</p><button id="hide" type="button">Hide</button></div>
+    <h2 style="margin-top:16px">Notebook</h2>
+    <div class="proto mono">WORDS HEARD</div>
+    <div id="nb-words"></div>
+    <ol id="nb-entries"></ol>
+    <div class="dev"><span class="mono">DEV</span> <button id="wake" type="button">Wake the room (ROOM_MEMORY = 40)</button></div>
+  </section>
+</main>
+<script type="module" src="deck.mjs"></script>
+</body>
+</html>

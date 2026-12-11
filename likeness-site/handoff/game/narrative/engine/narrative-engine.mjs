@@ -334,10 +334,32 @@ export function decide(graph, state, { decisionId, to }) {
   return freezeDeep(s);
 }
 
-/** Replay a decision log deterministically from a fresh run (used for save verification). */
-export function replay(graph, runId, decisions) {
+/**
+ * Commit a non-graph event (e.g. viewing an archive clip) transactionally.
+ * Same guarantees as decide(): one origin id, idempotent on replay, all-or-nothing.
+ * The effects are stored in the log entry so a save can be replayed without the
+ * source manifest. Allowed after a chapter has ended (the archive stays browsable).
+ */
+export function applyEvent(state, { eventId, effects = [], ref = null, kind = "event" }) {
+  if (typeof eventId !== "string" || !eventId) throw new NarrativeError("E_DECISION_ID", "eventId required");
+  if (state.decisions.includes(eventId)) return state;
+  const errs = effects.flatMap((e, i) => validateEffect(e, `event.effects[${i}]`));
+  if (errs.length) throw new NarrativeError("E_EVENT", "invalid event effects", errs);
+  const s = clone(state);
+  for (const e of effects) applyEffect(s, e);
+  s.decisions.push(eventId);
+  s.revision += 1;
+  s.log.push({ seq: s.log.length, decisionId: eventId, kind, ref, effects: clone(effects) });
+  return freezeDeep(s);
+}
+
+/**
+ * Replay a log deterministically from a fresh run (used for save verification).
+ * Items are graph decisions { decisionId, to } or events { kind, eventId, effects, ref }.
+ */
+export function replay(graph, runId, items) {
   let s = startRun(graph, runId);
-  for (const d of decisions) s = decide(graph, s, d);
+  for (const d of items) s = d.kind ? applyEvent(s, d) : decide(graph, s, d);
   return s;
 }
 
@@ -463,7 +485,9 @@ export function deserialize(text, graph = null) {
     // Strongest check: the decision log must replay to the same state. Migrated v1 saves
     // predate the decision log, so they are position-checked above but cannot be replayed.
     if (migratedFrom !== null && run.log.length === 0) return { run: freezeDeep(run), discovery: freezeDeep(discovery), migratedFrom, replayVerified: false };
-    const decisions = run.log.filter((e) => e.decisionId).map((e) => ({ decisionId: e.decisionId, to: e.nodes[0] }));
+    const decisions = run.log.filter((e) => e.decisionId).map((e) => (e.kind
+      ? { kind: e.kind, eventId: e.decisionId, effects: e.effects ?? [], ref: e.ref ?? null }
+      : { decisionId: e.decisionId, to: e.nodes[0] }));
     let replayed;
     try { replayed = replay(graph, run.runId, decisions); } catch (e) { throw new NarrativeError("E_SAVE_REPLAY", `decision log does not replay: ${e.message}`); }
     if (checksum(replayed) !== checksum(run)) throw new NarrativeError("E_SAVE_REPLAY", "saved state differs from its own decision log");
