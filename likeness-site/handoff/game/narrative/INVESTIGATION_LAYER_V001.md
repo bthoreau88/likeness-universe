@@ -188,11 +188,34 @@ Proposed GAME_LANE tasks:
 | Looking like a copy of the reference games | Original names (§3–§5), an original deck UI built on the OVS look, no borrowed text, layouts or footage |
 | THE OTHER becomes a combat threat | He is handled only by hiding (HUSH) and light. Combat stays banned |
 
-## 12. Open founder decisions
+## 12. Founder decisions (2026-12-11)
 
-| Decision | Question |
-|---|---|
-| **D-IL-1** | Loop time (the night repeats; routines run on the loop), or static routines? |
-| **D-IL-2** | Footage source: in-engine MetaHuman with a camcorder look (recommended), or live-action FMV? |
-| **D-IL-3** | Is the Cut gated by the lamp (recommended: it uses canon house rule 3), or by something else? |
-| **D-IL-4** | Should the companion site carry the player's witness record (read-only), and when? |
+| # | Question | Disposition |
+|---|---|---|
+| **D-IL-1** | Loop time or static routines? | **Fixed routines** (founder). Recorded as: the night loops in *loop time*, the clock stays at 3:14, and every routine runs the same authored schedule each pass. Routines and lines change only through facts the character has learned. *If "fixed" meant fully static, with no loop, say so and this row changes* |
+| **D-IL-2** | Footage source? | **In-engine with a camcorder look** (founder). MetaHuman performances, rendered through camcorder/VHS/CRT treatment, under the Character Fidelity Law |
+| **D-IL-3** | Gate the Cut with the lamp? | **Lamp gate, with a hint safety valve.** The founder delegated the call; the reasoning is in §12.1. Provisional: the founder can reverse it at any review |
+| **D-IL-4** | Companion witness record? | **Yes: each player's own watched recordings, read-only** (founder). `projectArchive()`: watched clips and revealed cuts only; never unwatched transcripts; no write path to the game. *When* it ships stays tied to the game existing |
+
+### 12.1 Why the lamp gate (D-IL-3)
+
+**Options considered:**
+- (a) Lamp off.
+- (b) A passive threshold, for example `ROOM_MEMORY ≥ n`.
+- (c) Always visible in reverse.
+
+**Why (a):**
+1. It is **canon**: house rule 3 ("Please keep the lamp on") gets a reason to be broken.
+2. It makes revelation a **choice with a cost**: DARK_DRIFT rises, THE OTHER may enter, and the player hides (HUSH). That joins the Cut, the house rules, mirror lag and the hide mechanic into one loop.
+3. It fits the theme. The truth about THE OTHER's edit is only visible in the dark he lives in.
+
+(b) is invisible to the player and feels arbitrary. (c) removes the tension entirely.
+
+**The risk of (a):** players who never think to turn the lamp off miss the Cut. The safety valve, which must ship with it:
+- The first time the player scrubs in reverse over a cut segment with the lamp **on**, the tape shows a visible **splice glitch** (a frame jump, a timecode skip) for a moment.
+- The notebook logs "the tape jumps here", with the timecode.
+- After a second sighting, the notebook adds NETTIE's line about the lamp.
+
+This teaches the rule without stating it, in keeping with "nothing is explained; everything is evidenced".
+
+**Engine impact:** none. A segment's `requires` is already a typed condition, so the lamp flag is data. The splice-glitch hint is presentation, plus an `archive.splice_seen` event (GL-25 prototype, GL-26 UE).
