@@ -77,10 +77,12 @@ test("FD-003: the internal prompt library is not linked from public navigation o
   assert.match(file("src/app/robots.ts"), /disallow:.*\/prompts\//);
 });
 
-test("FD-001: Journey stage I uses no combat-styled plate", () => {
+test("FD-001: Journey stage I uses no weapon-HUD / biomech-combat plate", () => {
+  // Founder decision 2026-12-12: Journey stage I keeps /stills/thoreau-stealth.png
+  // (no weapon, no HUD). This guards only against the genuine combat/HUD plates.
   const journey = file("src/components/companion/Journey.tsx");
   const stageOne = journey.slice(journey.indexOf('n: "I"'), journey.indexOf('n: "II"'));
-  assert.doesNotMatch(stageOne, /thoreau-stealth|open-world-city|drya-customization|drya-corridor|drya-atrium/);
+  assert.doesNotMatch(stageOne, /open-world-city|drya-customization|drya-corridor|drya-atrium/);
   const img = stageOne.match(/image:\s*"([^"]+)"/)[1];
   assert.ok(existsSync(join(root, "public", img.slice(1))), `missing ${img}`);
 });
