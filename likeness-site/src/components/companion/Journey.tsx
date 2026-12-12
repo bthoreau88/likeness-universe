@@ -33,6 +33,8 @@ const STAGES: Stage[] = [
     place: "EXT · THE STREET",
     line: "A cassette on the pavement outside Room 14.",
     body: "No case, no label the light will hold still long enough to read. The exterior cameras logged it at 03:14 — and again a minute before, which the timestamp refuses to explain.",
+    // FD-001 (founder decision 2026-12-12): keep thoreau-stealth here — no weapon,
+    // no HUD — until a purpose-made Dellwood exterior still is approved (G02B).
     image: "/stills/thoreau-stealth.png",
     tone: "teal",
   },
