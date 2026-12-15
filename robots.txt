@@ -1,4 +1,5 @@
 User-Agent: *
 Allow: /
+Disallow: /likeness-universe/prompts/
 
 Sitemap: https://bthoreau88.github.io/likeness-universe/sitemap.xml
