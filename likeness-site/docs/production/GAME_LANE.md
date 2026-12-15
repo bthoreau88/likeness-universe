@@ -138,6 +138,9 @@ One task per session. Do not start the next until the previous passback is accep
 Keep out of the first slice: hallway/office access, multiplayer, microphone input, final
 character art, save-system migration, branching beyond one event.
 
+Tooling candidates for GL-17 (editor remote-execution runner) and GL-07 (CC0 fetcher with provenance) are recorded in
+[INTAKE_EXTERNAL_MERIDIAN_DRIFT_V001.md](INTAKE_EXTERNAL_MERIDIAN_DRIFT_V001.md) (2026-12-08). They are reference only until a task adopts one with attribution.
+
 ---
 
 ## 6. Passback from a PC session
