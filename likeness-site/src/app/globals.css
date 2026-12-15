@@ -30,7 +30,10 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
-  overflow-x: hidden;
+  /* `clip` contains horizontal overflow WITHOUT establishing a scroll
+     container — unlike `hidden`, which made <body> the sticky scroll context
+     and broke the pinned scroll-scrub (reveal/street), leaving a tall void. */
+  overflow-x: clip;
 }
 
 /* ---- Frame-sequence sections: tall parent drives scroll ---- */
