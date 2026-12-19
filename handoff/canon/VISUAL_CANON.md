@@ -81,7 +81,22 @@ Hyperrealistic photography. Real human skin texture with visible pores, subtle s
 
 ---
 
-## Home-hero concept — "One room, many doors"
+## VC-002 — Home hero = post-credits fight stinger (APPROVED 2026-12-19)
+
+The home hero is a **post-credits fight stinger**: titles/credits settle, then a hard cut to a
+fight — **THOREAU vs THE OTHER** (his double; same face, wrong timing). Founder ruling: this is an
+**intentional rule-break** — the Stage-3 / alt-timeline stinger that promises the game's dark
+future. Logged as the canon **exception**; the main story stays "no combat, no bodies, no guards".
+
+- **Delivery:** photoreal cinematic (AI video) → **G02B + budget, HELD**. Zero-cost now = previs + timed prompt.
+- **The hard part (F-BLEND):** two identical faces. Canon keeps them identical in *design*; the engine gets separation only through **locked screen sides, a warm/cold light split, the Other's glasses blanked (eyes never seen), and its half-beat-late "wrongness"** — never a tight frontal 50/50 two-shot. One allowed visual difference: the Other's wardrobe a shade darker in value.
+- **Previs/prompt:** `handoff/previs/STINGER_LKN-PCS-001.md` (held draft, CLEARED TO RENDER: no).
+
+---
+
+## Home-hero concept — "One room, many doors" — SUPERSEDED 2026-12-19
+
+> Replaced by the post-credits fight stinger (VC-002). Kept for history; the windows prototype was declined.
 
 A façade of doors / lit windows — each frames the **same** motel Room 14 in a different state
 (warm/intact, flooded, ember, empty, craquelure-crawling, the Double standing too still). As the
