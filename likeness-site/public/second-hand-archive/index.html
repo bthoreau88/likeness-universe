@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Explore the character archive of LIKENESS : SECOND HAND, an Omnia Vanitas Studios cinematic experience.">
+<title>LIKENESS : SECOND HAND — The Archive</title>
+<link rel="stylesheet" href="archive.css">
+<script src="archive.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#archive">Skip to character archive</a>
+<header class="topbar">
+<a class="brand" href="../" aria-label="Back to LIKENESS Universe"><span class="mark" aria-hidden="true">◈</span><span>OMNIA VANITAS<br>STUDIOS</span></a>
+<nav aria-label="Archive navigation"><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a></nav>
+<button class="sound" id="sound" aria-pressed="false" aria-label="Enable room ambience">Sound <span id="soundState">OFF</span></button>
+</header>
+<main>
+<section class="threshold" id="threshold" aria-labelledby="hero-title">
+<div class="hero-bar"><span>LIKENESS UNIVERSE / SECOND HAND</span><span class="signal"><i></i><span id="reality">REALITY 01</span></span></div>
+<div class="ensemble" id="ensemble">
+<img class="ensemble-image current" id="primary" src="assets/ensemble-primary.jpeg" alt="LIKENESS: SECOND HAND ensemble poster featuring Thoreau, Beni, Obie Redd and The Teller" fetchpriority="high">
+<img class="ensemble-image" id="other" src="assets/ensemble-other.jpeg" alt="Alternate LIKENESS: SECOND HAND ensemble poster" aria-hidden="true">
+</div>
+<div class="hero-copy">
+<div><p class="micro">DELLWOOD MOTEL — ROOM 14</p><h1 id="hero-title">YOU ARE NOT<br>THE ONLY YOU<span>.</span></h1></div>
+<div class="hero-actions"><p>Enter the character archive. Look again. The people on the other side are not always the people you remember.</p><div class="buttons"><a class="solid" href="#archive">Enter the archive <span aria-hidden="true">↘</span></a><button class="outline" id="mirror" aria-pressed="false">Death / Mirror <span aria-hidden="true">◈</span></button></div></div>
+</div>
+</section>
+<section class="archive" id="archive" aria-labelledby="archive-title">
+<div class="section-head"><div><p class="micro">OMNIA VANITAS STUDIOS / CHARACTER COLLECTION</p><h2 id="archive-title">THE<br>ARCHIVE<span>.</span></h2></div><p>Inspect the campaign artwork, photographic studies and motion records. Select an identity to open its dossier.</p></div>
+<div class="dossier" id="dossier" tabindex="-1">
+<figure class="feature-image"><img id="feature" src="assets/poster-thoreau.jpeg" alt="Thoreau campaign artwork"><figcaption id="artLabel">CAMPAIGN ART</figcaption></figure>
+<div class="dossier-content">
+<div class="dossier-top"><span class="micro" id="record">CHARACTER / 01</span><span id="classification" class="stamp">CAMPAIGN ART</span></div>
+<h3 id="characterName">THOREAU</h3>
+<p id="characterNote">Character artwork and photographic references.</p>
+<div class="specimen" id="specimen"></div>
+<div class="actions">
+<button id="authority" class="dark-button">View identity study <span aria-hidden="true">↗</span></button>
+<button id="motion" class="dark-button" hidden>Play door reveal <span aria-hidden="true">▶</span></button>
+<button id="counterpart" class="dark-button" hidden>View alternate form <span aria-hidden="true">◈</span></button>
+</div>
+<p id="availability" class="availability" aria-live="polite"></p>
+<div class="stepper"><button id="prev" aria-label="Previous character">←</button><span id="position">01 / 11</span><button id="next" aria-label="Next character">→</button></div>
+</div>
+</div>
+<div class="index-head"><h3>Character index</h3><span class="micro">11 IDENTITIES / FORMS</span></div>
+<div class="roster" id="roster" aria-label="Character selection"></div>
+<noscript><p>Enable JavaScript to select characters and play motion records.</p></noscript>
+</section>
+<section class="screening" id="screening" aria-labelledby="screening-title">
+<div class="section-head"><div><p class="micro">MOTION STUDIES / DOOR REVEALS</p><h2 id="screening-title">THE OTHER<br>SIDE<span>.</span></h2></div><p>Seven supplied door-reveal studies. Open any frame to view the original short motion clip. Campaign variants are labeled separately.</p></div>
+<div id="screeningGrid" class="screening-grid"></div>
+</section>
+<section class="closing" aria-labelledby="closing-title"><div><p class="micro">DEATH / MIRROR</p><h2 id="closing-title">LOOK AGAIN.</h2><p>Return to the threshold and switch realities.</p></div><a class="outline" href="#threshold">Return to threshold ↑</a></section>
+</main>
+<footer><span>© 2026 OMNIA VANITAS STUDIOS</span><a href="../">LIKENESS UNIVERSE ↗</a></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle"><div class="dialog-top"><h2 id="viewerTitle">Artifact</h2><button id="closeDialog" aria-label="Close artifact viewer">×</button></div><div id="viewerBody"></div><p id="viewerNote" class="viewer-note"></p></dialog>
+<audio id="ambience" loop preload="none" src="../assets/audio/cue_00.wav"></audio>
+</body></html>

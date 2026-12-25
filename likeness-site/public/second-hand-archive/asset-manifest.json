@@ -1,0 +1,326 @@
+{
+  "version": "G03B-V001",
+  "original_assets": [
+    {
+      "path": "assets/authority-visor.jpeg",
+      "source_filename": "065E7264-010D-4491-8C81-AB619FB78E73.jpeg",
+      "type": "authority",
+      "bytes": 574356,
+      "sha256": "23ba249d9638a5f53b91db52805217867e31b8293cda36e49dae1b3f50790277",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/poster-adept.jpeg",
+      "source_filename": "177CCF42-2858-436C-A6B7-67A28C1EA745.jpeg",
+      "type": "poster",
+      "bytes": 578230,
+      "sha256": "1a379d31c52ee53415569a3e7d14b1cf46be43e65ccdf0c06bf7c4bdb5dfdb60",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/authority-obie.jpeg",
+      "source_filename": "2DC611E2-970A-4534-8FFE-DEEF2807E54D.jpeg",
+      "type": "authority",
+      "bytes": 514810,
+      "sha256": "f15f6d3f0d40242f9e43df04539c6fad4627f328d666af9d890f4683edefb270",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/authority-adept.jpeg",
+      "source_filename": "3A3677DF-29AC-405D-B81C-3518FCD7A262.jpeg",
+      "type": "authority",
+      "bytes": 732374,
+      "sha256": "15be204c055f961ff8fef77d69855e94f73bb078502566fd3e644d9aa2bb10b0",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/authority-mimic.jpeg",
+      "source_filename": "5DF98FB1-A0CC-4710-B802-D19AA8B05E14.jpeg",
+      "type": "authority",
+      "bytes": 457603,
+      "sha256": "a9ac5edb0ca2d31288e7b2be5fa71d844ac064333a3d1c891c8ebba5b1b95167",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/poster-beni.jpeg",
+      "source_filename": "6187563B-8157-4535-B78E-F1EFE47C805B.jpeg",
+      "type": "poster",
+      "bytes": 486466,
+      "sha256": "894408d21a596edf6f59af8c1afa560470bca97172fd532284de7ff72fa98224",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/ensemble-other.jpeg",
+      "source_filename": "6208BBD1-1768-4834-8626-EC43F0DF3962.jpeg",
+      "type": "ensemble",
+      "bytes": 337494,
+      "sha256": "8913bc491e35e26046fc0793443fb1fd1f86c1884acb9a69318ac39932935a2c",
+      "width": 1536,
+      "height": 830
+    },
+    {
+      "path": "assets/poster-teller.jpeg",
+      "source_filename": "6CB5D12F-8DFD-4A8B-9149-835A7DCC1F51.jpeg",
+      "type": "poster",
+      "bytes": 502562,
+      "sha256": "73e979c71069b3a69304cd8ed79fa4b4a07edce8c8a8a4ca35406c101914af4b",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/authority-thoreau.jpeg",
+      "source_filename": "75655F5C-C699-49AE-804E-26088F91D0FE.jpeg",
+      "type": "authority",
+      "bytes": 502822,
+      "sha256": "bd108eb09ac1581d4efb216e08301fb03251a7a9f0bbcf3074875cd329f7451d",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/authority-beni.jpeg",
+      "source_filename": "78EEF38D-BADC-4804-B99A-9DF6CB6B6E32.jpeg",
+      "type": "authority",
+      "bytes": 472390,
+      "sha256": "e326541479d2e30f9e71ca562846df0ca75524332a22b2a98a88b16eb70447be",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/poster-filter.jpeg",
+      "source_filename": "87B85B52-8D48-4D64-9B3B-5EFD6EC9F346.jpeg",
+      "type": "poster",
+      "bytes": 498892,
+      "sha256": "bf2a58caf1491b72cd732f8eefc114e895c44926e571132c12becac4ca43b0c9",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/authority-filter.jpeg",
+      "source_filename": "8CF1C828-6939-4E19-8B30-8BA618D11DEA.jpeg",
+      "type": "authority",
+      "bytes": 560763,
+      "sha256": "cc1bed8773fca4caa3769a2f234232f44d4bc7b8d6194facfca7016acf49d860",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/ensemble-primary.jpeg",
+      "source_filename": "906BFD7B-B969-498D-9D87-EBB620375483.jpeg",
+      "type": "ensemble",
+      "bytes": 351552,
+      "sha256": "adc191760b2f356570c9d156afc0bc03e14ae7446276c6b648412b7d7b3c0657",
+      "width": 1536,
+      "height": 830
+    },
+    {
+      "path": "assets/poster-mimic.jpeg",
+      "source_filename": "9B140A7A-314F-429F-9A78-FBF4C7637BE4.jpeg",
+      "type": "poster",
+      "bytes": 502698,
+      "sha256": "60a8646c6f2e6e7ef812d862bde043947fe342edcd474071451725c8133dc089",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/authority-piper.jpeg",
+      "source_filename": "C07FB6D1-A199-424E-B851-1BE323FBCFD2.jpeg",
+      "type": "authority",
+      "bytes": 577232,
+      "sha256": "e24dd7716c2d90cf6d0c43da7842230eae1162fc919b526f39e37fd1e51bef01",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/portrait-thoreau.jpeg",
+      "source_filename": "CBD36F75-9A2D-45B8-AFA7-CD4B35BFFB26.jpeg",
+      "type": "portrait",
+      "bytes": 458426,
+      "sha256": "0c0b583353932d873bcc36b3568ad3066b514748c20b336e8b6087fbe07ff33e",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/poster-scarface.jpeg",
+      "source_filename": "CCC1F054-CEDE-4714-90D4-5980855F30F3.jpeg",
+      "type": "poster",
+      "bytes": 537494,
+      "sha256": "dd73789f6aac694aa4759e4a31b1453b45e9dbfad4e74656ea0d9be21bfcfdf0",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/poster-obie.jpeg",
+      "source_filename": "D3BD5EE6-4760-4614-8FA7-C2F388DE2271.jpeg",
+      "type": "poster",
+      "bytes": 467467,
+      "sha256": "cd9b0a6b6273244279278a11b08ce373bf1dec53c5d755ec29c374ceb35c8727",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/poster-dark-beni.jpeg",
+      "source_filename": "D93C01ED-2CDB-4B3D-BC49-F7CC11A9C5BE.jpeg",
+      "type": "poster",
+      "bytes": 420985,
+      "sha256": "ddefada2726d308470b8d7325eabb10e64600e5f8c9c672736363d5f9aca02b1",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/authority-teller.jpeg",
+      "source_filename": "D97B0039-FE61-4F00-845F-DFEF59810408.jpeg",
+      "type": "authority",
+      "bytes": 587664,
+      "sha256": "2598cc6c9cd37767f2f3f7ac537fb2d0096391e83789990e600e5b85822ecf0a",
+      "width": 1055,
+      "height": 1491
+    },
+    {
+      "path": "assets/poster-thoreau.jpeg",
+      "source_filename": "F6B6C44E-B9AC-4272-86FE-607CB58E05F6.jpeg",
+      "type": "poster",
+      "bytes": 557551,
+      "sha256": "e10dae24c70756035005ef065b1e014210367b0e2049cd3fb939d3800f4f01bd",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/poster-visor.jpeg",
+      "source_filename": "FF1D7EEE-7D8B-436D-8BCB-273605A64B7C.jpeg",
+      "type": "poster",
+      "bytes": 532000,
+      "sha256": "55397ba6b6a830732e6d5d2249a8557e1c42fbdc236a19dcba3b68e9559f2085",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "assets/door-dark-beni-variant.mp4",
+      "source_filename": "hf_20261214_235530_3cea57bb-1e26-4fff-91cb-06b3d76faea1.mp4",
+      "type": "door",
+      "bytes": 401591,
+      "sha256": "cc269006b7d4031ab5a21806f6536d378df19c36f2e5f3f3decfc247ec1aa8d5",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-adept.mp4",
+      "source_filename": "hf_20261214_235530_a056bd3f-e7c9-4d8d-a056-38cd63ed705c.mp4",
+      "type": "door",
+      "bytes": 597510,
+      "sha256": "208c046930023fa817380029e499cbcece185173ad2f98e10a7349634e59b2e2",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-filter.mp4",
+      "source_filename": "hf_20261214_235530_d58b9763-f19c-474f-8e09-d77497150e54.mp4",
+      "type": "door",
+      "bytes": 534198,
+      "sha256": "358e48919ee0962b82aaf57a9b2184a20240090763f1beac4967b8590c49e3f9",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-beni.mp4",
+      "source_filename": "hf_20261214_235531_594836a3-263b-4819-9cf8-b32c6293215c.mp4",
+      "type": "door",
+      "bytes": 641236,
+      "sha256": "e85d1caf7999fa2a06ab3d0ee1766b8b501b04d4b02ef5517bd784b0cfe57b0b",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-obie.mp4",
+      "source_filename": "hf_20261214_235533_7cf30ab2-ff2a-41ad-b600-c7d361eaab6f.mp4",
+      "type": "door",
+      "bytes": 583296,
+      "sha256": "0830c5a895737894a7bbd8ad14ddf5934fb79f6a10485781bebb606a8c27bea3",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-mimic.mp4",
+      "source_filename": "hf_20261214_235534_0a3342d0-747f-4d40-b75d-974574e83b9c.mp4",
+      "type": "door",
+      "bytes": 555195,
+      "sha256": "633182c9d2c4e1d72e7d706b5b948d7076f49c982dd7ad700b619dab4952eb13",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    },
+    {
+      "path": "assets/door-teller.mp4",
+      "source_filename": "hf_20261214_235538_0c01eb00-e428-43bb-b664-5c563d350f0f.mp4",
+      "type": "door",
+      "bytes": 608257,
+      "sha256": "6fdeca28e7762bcf61948fffbfb12d7a685194a5b68b26100993641ea889b404",
+      "width": 854,
+      "height": 480,
+      "duration": 2.041667
+    }
+  ],
+  "reference_only": 10,
+  "note": "Source bytes preserved. External fashion references are art direction only. No new model generations.",
+  "derivatives": [
+    {
+      "path": "assets/door-adept.jpg",
+      "source": "assets/door-adept.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 28582,
+      "sha256": "6c4c0f2c9413926dac9c06dbb6e14e3159d70b86f7c1156da3917b247ea8bdd3"
+    },
+    {
+      "path": "assets/door-beni.jpg",
+      "source": "assets/door-beni.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 15030,
+      "sha256": "e72542941eb87380a918ad9a64685c84d1cec350c9903f468d884e9a13c61d83"
+    },
+    {
+      "path": "assets/door-dark-beni-variant.jpg",
+      "source": "assets/door-dark-beni-variant.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 13120,
+      "sha256": "87b5dc38c2b4a7fd41e79670b9cfd82139a18c2270049e19afc9f4162aec377a"
+    },
+    {
+      "path": "assets/door-filter.jpg",
+      "source": "assets/door-filter.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 17229,
+      "sha256": "199d64272d5711ab3deaa924ed520bfe9c33c584680c2cbe4aa48c2dc4115aef"
+    },
+    {
+      "path": "assets/door-mimic.jpg",
+      "source": "assets/door-mimic.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 17990,
+      "sha256": "f2f3b0d6beebd6030cc75827ca112261b2e2bf0d3665c88d1be7d17880fb2dc6"
+    },
+    {
+      "path": "assets/door-obie.jpg",
+      "source": "assets/door-obie.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 17189,
+      "sha256": "d6a6a3ed6f5dd98410c70191dacbe5e1dc3017f4088520a6018fe0b814b696ee"
+    },
+    {
+      "path": "assets/door-teller.jpg",
+      "source": "assets/door-teller.mp4",
+      "operation": "Frame extraction at 1.6s",
+      "bytes": 24063,
+      "sha256": "8cb55c6f0bd2e766948ace8dbd871e3e21a761ab0572a4597d2c3c28c2568bfb"
+    }
+  ]
+}
