@@ -18,3 +18,6 @@
 @media(max-width:620px){.identity-tile-face{height:61px;max-width:100%;width:auto;aspect-ratio:auto}.identity-window .identity-face-frame{height:79%}}
 .identity-tile-face{width:min(100%,88px);margin-inline:auto;aspect-ratio:.92}
 @media(max-width:620px){.identity-tile-face{width:min(100%,56px);height:61px}}
+/* Narrower thumbnail mask excludes the reel's side labels. */
+.identity-tile-face{width:min(100%,clamp(44px,5.3vw,75px))}
+@media(max-width:620px){.identity-tile-face{width:min(100%,45px)}}
