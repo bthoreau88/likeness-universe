@@ -1,0 +1,323 @@
+{
+  "version": "V002",
+  "source": "LKN_UNIVERSE_COMPLETE_PRODUCTION_BOOK_V005 promotional directory and separately supplied face cards",
+  "scope": "Public-facing campaign material only; production book and non-promotional source files excluded.",
+  "faces": [
+    {
+      "id": "thoreau",
+      "source_name": "01_Thoreau_Beanie_4K.PNG",
+      "source_sha256": "eb5aba4de8aec88492b8caaa62560bf8892e4e240e3f345bace343d9610417e7",
+      "source_dimensions": [
+        3840,
+        2044
+      ],
+      "path": "assets/faces/thoreau.webp",
+      "dimensions": [
+        1800,
+        958
+      ],
+      "bytes": 49064,
+      "sha256": "0c069c0a2093650e478f95e38423ae64b133742af245442ab832418b6a85dfae",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "beni",
+      "source_name": "3D4982FC-E386-4C92-BF85-0D197AD32286.PNG",
+      "source_sha256": "f481ed9bed94698a7b28867190293ff1f5ba931873124edf9b4b11f27219c1c9",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/beni.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 31686,
+      "sha256": "7dfbdda09c2fe3f974a71315051741988468136215c3a38176fb911f8c1e7d15",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "obie",
+      "source_name": "9B6182B0-7F86-421B-9F1C-65D9C5B397DE.PNG",
+      "source_sha256": "f54ce6cfaf3d1b53b6dc9b342aa98bf2f4a589174c94b7257f41ff0f8af156c5",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/obie.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 37796,
+      "sha256": "5606bb7be38ec631f04b8e4a63b15e3fcc101e3f6b290d4e289fecf9f2b0d349",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "adept",
+      "source_name": "67832A77-D96D-4C0D-B0F8-49DB8E5CD3D0.PNG",
+      "source_sha256": "24075b83086bfa35346fd1a6f4debfec2658de084c3d961e59bca12a39a11d2c",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/adept.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 39100,
+      "sha256": "44c3ece4384fbc31e95af7bbbb17986231fb7d699d9026fe005ce8333f244ff4",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "visor",
+      "source_name": "E9EFC556-679C-44FF-9E10-B87C54BF47AF.PNG",
+      "source_sha256": "7f17b3591cfba79fc87cb71ddac0e6f44223614a88c5723596c26090b33f0adf",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/visor.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 34062,
+      "sha256": "602ceda7073f25081eaf991278f6682ff454f32b14f7636b3d3b047f419cb2d2",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "teller",
+      "source_name": "7E1BA6CB-492D-4782-ADC5-228AD4B16BD0.PNG",
+      "source_sha256": "f6beb76b963ffa8c754f95a8cf0f200be628eb52229e09fc0f6bc3b12cba6d87",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/teller.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 46580,
+      "sha256": "412348f7ea9be13b1aa460af2caa891f90ec45c2a95d958182c455256e5d285d",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "filter",
+      "source_name": "51B54F7E-80CE-400E-B713-A1F98670717F.PNG",
+      "source_sha256": "98270510cf5c21671ef065698c8ff88f616bf3a19bfd0710dd71fc37052ab12a",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/filter.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 30480,
+      "sha256": "a7471871dba3f3ed4c60175a40b5ee751cd82b2e6898046cbbfe0ff6eec7fd77",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "dark-beni",
+      "source_name": "8C2CD3BD-3858-45DE-A850-435DC0559DF5.PNG",
+      "source_sha256": "306bf8e1e00088e7cc781bb1ba15a0c27f086277a958b822340058d57927036c",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/dark-beni.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 37642,
+      "sha256": "925255f243490a485dbe088b5b62856467c88879571a7225f78ed0f946268021",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "mimic",
+      "source_name": "12508E41-EB64-4543-BB10-047B99903462.jpeg",
+      "source_sha256": "9eb79db555113e56fd242c488c022b95a423bc2411db5369a30179a0e83066bb",
+      "source_dimensions": [
+        1536,
+        818
+      ],
+      "path": "assets/faces/mimic.webp",
+      "dimensions": [
+        1536,
+        818
+      ],
+      "bytes": 57670,
+      "sha256": "79d39ba7420c443274465a2891f2cb7a08839e893b4de91d0b7401febd75c740",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    },
+    {
+      "id": "scarface",
+      "source_name": "2B56817C-DC7D-42AA-955A-16D07B47E773.PNG",
+      "source_sha256": "0ae1c6e7f6e2498d4ebe130d0978dc381b5a60ddc48a6572ffd150aced8b917f",
+      "source_dimensions": [
+        1719,
+        915
+      ],
+      "path": "assets/faces/scarface.webp",
+      "dimensions": [
+        1719,
+        915
+      ],
+      "bytes": 32802,
+      "sha256": "90e37583ed559870235070325c1e53f79c68f6e1d1b75aca0bd8a2375fee52fd",
+      "conversion": "WebP encoding; full source card, no composition or identity alteration."
+    }
+  ],
+  "campaign": [
+    {
+      "id": "crosswalk",
+      "title": "Crosswalk",
+      "source_name": "741BC481-D412-42BC-BA1E-E1772C277CDD.PNG",
+      "source_sha256": "a07352b719abdbe72611d79135394731684f522514aabb5676c921e18beb0eb9",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "path": "assets/campaign/crosswalk.webp",
+      "dimensions": [
+        1050,
+        1400
+      ],
+      "bytes": 177104,
+      "sha256": "1e3cf32dc7124f372aa9981f8e14563dbe9736a17f88d38372a87bfc262b2dac",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "corridor",
+      "title": "Corridor",
+      "source_name": "Photoroom_20260926_021733.PNG",
+      "source_sha256": "e45e40e0af09084b45dcbc818f7fea9633602b085a0c43e6f598193557f63c0f",
+      "source_dimensions": [
+        1517,
+        1037
+      ],
+      "path": "assets/campaign/corridor.webp",
+      "dimensions": [
+        1400,
+        957
+      ],
+      "bytes": 65608,
+      "sha256": "534897a7dc8cb7d221fc6f3e356f6b10a4d91ec43bb1717456ea02ba817170e6",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "reflection",
+      "title": "Reflection",
+      "source_name": "E6D52DD3-2965-4519-BAAE-FA147A58C83C.PNG",
+      "source_sha256": "5547aab8df739b38daf68324cca7f36df0b67c89d9bc773d8ec901c8b3f2e99f",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "path": "assets/campaign/reflection.webp",
+      "dimensions": [
+        788,
+        1400
+      ],
+      "bytes": 164744,
+      "sha256": "aa3f057768aa5b5b32a61df10372ab2dd8c47ac9bcb111597d41b062449c10e4",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "eye-trailer",
+      "title": "Trailer artwork",
+      "source_name": "Second_Hand_Trailer.JPEG",
+      "source_sha256": "f026b53c8d61fd5a608f0e8067a0bd3b47a8d6250989b810ba361399fc3a88c1",
+      "source_dimensions": [
+        1920,
+        1080
+      ],
+      "path": "assets/campaign/eye-trailer.webp",
+      "dimensions": [
+        1400,
+        788
+      ],
+      "bytes": 94632,
+      "sha256": "74803037c4d690d23d915c199798b1e5ecf8d9f3ee5d07097f7580deb16c32ab",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "ensemble",
+      "title": "Ensemble",
+      "source_name": "F222BD30-BA26-4E3C-A985-01332578E8CD.PNG",
+      "source_sha256": "f734161f5f0565c131509309c9b2aeec3fd5313794abb156edf4138435cb1af9",
+      "source_dimensions": [
+        1024,
+        1536
+      ],
+      "path": "assets/campaign/ensemble.webp",
+      "dimensions": [
+        933,
+        1400
+      ],
+      "bytes": 204948,
+      "sha256": "229d64f8c2a2ce8465cbd7db78daf11ee7282eae766a4b4690875d81ac09530b",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "beni-trailer",
+      "title": "Beni / trailer artwork",
+      "source_name": "Second_Hand_R3_Trailer.jpg",
+      "source_sha256": "8ae78bf3d6eca5e887e2630fee1e42011f6cf6437b71a56308e25fdc103add15",
+      "source_dimensions": [
+        2074,
+        1196
+      ],
+      "path": "assets/campaign/beni-trailer.webp",
+      "dimensions": [
+        1400,
+        807
+      ],
+      "bytes": 79946,
+      "sha256": "0d9b10070208580d35e53211be4e8b2e26d08e8b4e24d4817de10fb323a91d21",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "inverted-motel",
+      "title": "Inverted motel",
+      "source_name": "IMG_4507.jpg",
+      "source_sha256": "8e5440b6c06ca6f87f82e532eca4c04da32c85a0fdf0ad99b40be486d31bf526",
+      "source_dimensions": [
+        896,
+        1200
+      ],
+      "path": "assets/campaign/inverted-motel.webp",
+      "dimensions": [
+        896,
+        1200
+      ],
+      "bytes": 111272,
+      "sha256": "308be173e619a87796b9ac9777ad57cf206fde314e0dbe377087eb5364570ab3",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    },
+    {
+      "id": "winter",
+      "title": "Winter campaign",
+      "source_name": "6567C1FA-64D1-4DE4-BBE9-10D336ED6E5F.PNG",
+      "source_sha256": "5aa2ca2e18c49a218bf2aef916f2ee0f0c3b8316baa842ffd423d3c5c0e8c1dd",
+      "source_dimensions": [
+        1089,
+        1444
+      ],
+      "path": "assets/campaign/winter.webp",
+      "dimensions": [
+        1056,
+        1400
+      ],
+      "bytes": 294986,
+      "sha256": "8dc8d7e4dfd29735715aaa82a83f095da60d3dcf7e052e8ed096068332ff45e9",
+      "conversion": "WebP encoding and size limit; no composition or identity alteration."
+    }
+  ]
+}

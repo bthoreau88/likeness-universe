@@ -7,16 +7,29 @@
 <meta name="description" content="Explore the character archive of LIKENESS : SECOND HAND, an Omnia Vanitas Studios cinematic experience.">
 <title>LIKENESS : SECOND HAND — The Archive</title>
 <link rel="stylesheet" href="archive.css">
+<link rel="stylesheet" href="identity.css">
 <script src="archive.js" defer></script>
+<script src="identity.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#archive">Skip to character archive</a>
+<a class="skip" href="#identity">Skip to identity interface</a>
 <header class="topbar">
 <a class="brand" href="../" aria-label="Back to LIKENESS Universe"><span class="mark" aria-hidden="true">◈</span><span>OMNIA VANITAS<br>STUDIOS</span></a>
-<nav aria-label="Archive navigation"><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a></nav>
+<nav aria-label="Archive navigation"><a href="#identity">Identities</a><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a><a href="#campaign">Campaign</a></nav>
 <button class="sound" id="sound" aria-pressed="false" aria-label="Enable room ambience">Sound <span id="soundState">OFF</span></button>
 </header>
 <main>
+<section class="identity" id="identity" aria-labelledby="identity-heading" data-face="thoreau" data-reality="original">
+<div class="identity-inner">
+<div class="identity-mast"><strong>OVS / IDENTITY INTERFACE</strong><span class="identity-status">DELLWOOD MOTEL / ROOM 14</span></div>
+<div class="identity-intro"><h1 id="identity-heading">LIKENESS<span>: SECOND HAND</span></h1><p>Select or swipe through faces. Switch between original and mirror views, or enter the character archive.</p></div>
+<div class="identity-stage">
+ <div class="identity-left"><div><p class="identity-kicker">Identity index</p><p class="identity-index"><span id="identityOrdinal" style="font:inherit;color:inherit;display:inline;margin:0">01</span><span> / 10 FACE RECORDS</span></p></div><div class="identity-signal" aria-hidden="true"><span>VISUAL SIGNAL</span><div class="wave" id="identityWave"></div></div><div class="identity-ruler"><span>DEMO / REEL</span><span>V001</span></div></div>
+ <div class="identity-window" id="identityWindow"><div class="identity-window-top"><span>FACIAL STUDY</span><span>• <span id="identityReality">ORIGINAL</span></span></div><div class="identity-orbit" aria-hidden="true"></div><div class="identity-face-frame" id="identityFace" role="img" aria-label="Thoreau — supplied low-poly face illustration"><noscript><img src="assets/faces/thoreau.webp" alt="Thoreau"></noscript></div><div class="identity-ghost" aria-hidden="true"></div><div class="identity-reticle" aria-hidden="true"></div><span class="scan" aria-hidden="true"></span><div class="identity-window-bottom"><strong id="identityAsset">THOREAU</strong><span>DEMO / REEL.V001</span></div></div>
+ <div class="identity-right"><div aria-live="polite"><p class="identity-kicker">Selected likeness</p><h2 class="identity-title" id="identityName">Thoreau</h2><p class="identity-type" id="identityType">Face study</p><p class="identity-note" id="identityNote">The supplied beanie-and-glasses demo reel.</p></div><div class="identity-controls"><a class="identity-open" id="identityOpen" href="#dossier">Open dossier <span aria-hidden="true">↗</span></a><button id="identityMirror" type="button" aria-pressed="false">Death / Mirror <span aria-hidden="true">◈</span></button><button id="identityPartner" type="button" hidden>Switch identity</button><div class="identity-step"><button id="identityPrev" type="button" aria-label="Previous face">←</button><button id="identityNext" type="button" aria-label="Next face">→</button></div></div></div>
+</div>
+<p class="identity-selector-label">Select an identity</p><div class="identity-selector" id="identitySelector" aria-label="Low-poly face navigation"></div>
+</div></section>
 <section class="threshold" id="threshold" aria-labelledby="hero-title">
 <div class="hero-bar"><span>LIKENESS UNIVERSE / SECOND HAND</span><span class="signal"><i></i><span id="reality">REALITY 01</span></span></div>
 <div class="ensemble" id="ensemble">
@@ -24,7 +37,7 @@
 <img class="ensemble-image" id="other" src="assets/ensemble-other.jpeg" alt="Alternate LIKENESS: SECOND HAND ensemble poster" aria-hidden="true">
 </div>
 <div class="hero-copy">
-<div><p class="micro">DELLWOOD MOTEL — ROOM 14</p><h1 id="hero-title">YOU ARE NOT<br>THE ONLY YOU<span>.</span></h1></div>
+<div><p class="micro">DELLWOOD MOTEL — ROOM 14</p><h2 id="hero-title">YOU ARE NOT<br>THE ONLY YOU<span>.</span></h2></div>
 <div class="hero-actions"><p>Enter the character archive. Look again. The people on the other side are not always the people you remember.</p><div class="buttons"><a class="solid" href="#archive">Enter the archive <span aria-hidden="true">↘</span></a><button class="outline" id="mirror" aria-pressed="false">Death / Mirror <span aria-hidden="true">◈</span></button></div></div>
 </div>
 </section>
@@ -54,9 +67,20 @@
 <div class="section-head"><div><p class="micro">MOTION STUDIES / DOOR REVEALS</p><h2 id="screening-title">THE OTHER<br>SIDE<span>.</span></h2></div><p>Seven supplied door-reveal studies. Open any frame to view the original short motion clip. Campaign variants are labeled separately.</p></div>
 <div id="screeningGrid" class="screening-grid"></div>
 </section>
+<section class="campaign-archive" id="campaign" aria-labelledby="campaign-title"><div class="campaign-inner"><div class="section-head"><div><p class="micro">LIKENESS : SECOND HAND / PROMOTIONAL COLLECTION</p><h2 id="campaign-title">THE<br>CAMPAIGN<span>.</span></h2></div><p>Posters, trailer artwork and key art from the production-book promotional collection. Select an image to view it in full.</p></div><div class="campaign-grid">
+<button class="campaign-card" type="button" data-src="assets/campaign/crosswalk.webp" data-title="Crosswalk"><img src="assets/campaign/crosswalk.webp" alt="Crosswalk — promotional artwork" loading="lazy"><span>Crosswalk<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/corridor.webp" data-title="Corridor"><img src="assets/campaign/corridor.webp" alt="Corridor — promotional artwork" loading="lazy"><span>Corridor<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/reflection.webp" data-title="Reflection"><img src="assets/campaign/reflection.webp" alt="Reflection — promotional artwork" loading="lazy"><span>Reflection<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/eye-trailer.webp" data-title="Trailer artwork"><img src="assets/campaign/eye-trailer.webp" alt="Trailer artwork — promotional artwork" loading="lazy"><span>Trailer artwork<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/ensemble.webp" data-title="Ensemble"><img src="assets/campaign/ensemble.webp" alt="Ensemble — promotional artwork" loading="lazy"><span>Ensemble<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/beni-trailer.webp" data-title="Beni / trailer artwork"><img src="assets/campaign/beni-trailer.webp" alt="Beni / trailer artwork — promotional artwork" loading="lazy"><span>Beni / trailer artwork<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/inverted-motel.webp" data-title="Inverted motel"><img src="assets/campaign/inverted-motel.webp" alt="Inverted motel — promotional artwork" loading="lazy"><span>Inverted motel<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-src="assets/campaign/winter.webp" data-title="Winter campaign"><img src="assets/campaign/winter.webp" alt="Winter campaign — promotional artwork" loading="lazy"><span>Winter campaign<b aria-hidden="true">↗</b></span></button>
+</div></div></section>
 <section class="closing" aria-labelledby="closing-title"><div><p class="micro">DEATH / MIRROR</p><h2 id="closing-title">LOOK AGAIN.</h2><p>Return to the threshold and switch realities.</p></div><a class="outline" href="#threshold">Return to threshold ↑</a></section>
 </main>
 <footer><span>© 2026 OMNIA VANITAS STUDIOS</span><a href="../">LIKENESS UNIVERSE ↗</a></footer>
 <dialog id="viewer" aria-labelledby="viewerTitle"><div class="dialog-top"><h2 id="viewerTitle">Artifact</h2><button id="closeDialog" aria-label="Close artifact viewer">×</button></div><div id="viewerBody"></div><p id="viewerNote" class="viewer-note"></p></dialog>
 <audio id="ambience" loop preload="none" src="../assets/audio/cue_00.wav"></audio>
 </body></html>
+

@@ -52,6 +52,7 @@ function select(i,scroll=false){
   if(!p[key])continue;const b=create("button");b.type="button";const im=create("img");im.src=media(p[key]);im.loading="lazy";im.alt=p.name+" "+label;b.append(im,create("span",null,label+" ↗"));b.addEventListener("click",()=>showArtifact(p,key==="study"?"study":"portrait",b));$("specimen").append(b);
  }
  [...$("roster").children].forEach((b,j)=>b.setAttribute("aria-pressed",String(j===index)));
+ if(typeof CustomEvent!=="undefined")document.dispatchEvent?.(new CustomEvent("archive:select",{detail:{id:p.id}}));
  if(scroll){$("dossier").scrollIntoView({block:"start"});$("dossier").focus({preventScroll:true})}
 }
 for(const [i,p] of people.entries()){
@@ -69,3 +70,4 @@ function soundUI(){ $("sound").setAttribute("aria-pressed",String(sound));$("sou
 $("sound").addEventListener("click",async()=>{if(sound){audio.pause();sound=false;soundUI();return}try{await audio.play();sound=true}catch{sound=false;$("soundState").textContent="UNAVAILABLE";return}soundUI()});
 audio.addEventListener("error",()=>{sound=false;soundUI();$("soundState").textContent="UNAVAILABLE"});
 select(0);
+

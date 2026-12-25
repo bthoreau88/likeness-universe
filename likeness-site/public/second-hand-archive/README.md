@@ -1,4 +1,4 @@
-# LIKENESS : SECOND HAND — Immersive Archive V001
+# LIKENESS : SECOND HAND — Immersive Archive V002
 
 An isolated, dependency-free browser prototype for founder review. Opens at
 `/second-hand-archive/index.html` inside the static exported site (including the
@@ -27,3 +27,15 @@ Run `npm run validate:production`, `npm run test:production`, `npm run lint`,
 and a base-path static build before merging. Review desktop, mobile, keyboard,
 screen reader, asset loading, motion continuity and identity in an actual
 browser. No integrated application/route build or deployment is implied.
+
+
+## V002 — identity-driven interface
+Ten supplied low-poly-style **2D face cards** form the primary navigation: a face
+viewport, pointer tilt, aperture transitions, mirror palette, paired identities,
+and synchronized access to the original campaign dossier. This is 2D browser
+motion, not a rigged 3D mesh. The art has not been regenerated. The eight curated
+campaign images are separately labeled promotional material. All 18 new assets
+are web-encoded full source compositions with source and derivative hashes in
+`identity-manifest.json`; the production book and unselected material are excluded.
+The Piper has no face card in this batch and remains accessible in the original
+11-entry archive. The interface is keyboard-accessible and observes reduced-motion.
