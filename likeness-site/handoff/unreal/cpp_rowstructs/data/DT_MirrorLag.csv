@@ -1,0 +1,6 @@
+stage_id,lag_seconds,gaze_lock,pose_anim,proxy_mesh,audio_cue,room_state_required
+STATE_00_NORMAL,0.0,false,,MH_Thoreau,,STATE_00_NORMAL
+STAGE_MICRO_LAG,0.25,false,,MH_Thoreau,cue_mirror_low,STATE_02_MIRROR_LAG
+STAGE_GAZE_DESYNC,0.25,true,,MH_Thoreau,cue_mirror_low,STATE_02_MIRROR_LAG
+STAGE_POSE_CONTRA,0.0,true,ANIM_DarkThoreau_MirrorHold_01,MH_Thoreau,cue_mirror_wrong,STATE_02_MIRROR_LAG
+STAGE_PRESENCE,0.0,true,ANIM_DarkThoreau_Stillness_01,MH_Dark_Thoreau,cue_mirror_wrong,STATE_02_MIRROR_LAG
