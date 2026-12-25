@@ -1,0 +1,27 @@
+{
+  "schema": "lkn-threshold-v003/1",
+  "units": "m",
+  "scope": "promotional installation, not game canon",
+  "stride": 10,
+  "triangles": 14904,
+  "meshObjects": 146,
+  "bounds": {
+    "xmin": -1.65,
+    "xmax": 1.65,
+    "ymin": -4.4,
+    "ymax": 4.05
+  },
+  "spawn": {
+    "x": 0,
+    "y": -4.03,
+    "z": 1.55,
+    "yaw": 0
+  },
+  "portal": {
+    "x": 0,
+    "y": 3.65,
+    "radius": 1.4
+  },
+  "meshSHA256": "a46da97d7066885441145e514e0ce94f0b3e80326387032968d8c8fe10f9b3ba",
+  "compressedSHA256": "98fd85f45e9cdfedc04e6d59b3e27ea9138647d9c17a6ee14e4eedd1f8c6486f"
+}

@@ -8,21 +8,39 @@
 <title>LIKENESS : SECOND HAND — The Archive</title>
 <link rel="stylesheet" href="archive.css">
 <link rel="stylesheet" href="identity.css">
+<link rel="stylesheet" href="threshold-v3.css">
 <script src="archive.js" defer></script>
 <script src="identity.js" defer></script>
+<script src="threshold-logic.js" defer></script>
+<script src="threshold-v3.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#identity">Skip to identity interface</a>
+<a class="skip" href="#playable-threshold">Skip to the threshold</a>
 <header class="topbar">
 <a class="brand" href="../" aria-label="Back to LIKENESS Universe"><span class="mark" aria-hidden="true">◈</span><span>OMNIA VANITAS<br>STUDIOS</span></a>
-<nav aria-label="Archive navigation"><a href="#identity">Identities</a><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a><a href="#campaign">Campaign</a></nav>
+<nav aria-label="Archive navigation"><a href="#playable-threshold">Enter</a><a href="#identity">Identities</a><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a><a href="#campaign">Campaign</a></nav>
 <button class="sound" id="sound" aria-pressed="false" aria-label="Enable room ambience">Sound <span id="soundState">OFF</span></button>
 </header>
 <main>
+<section class="playable-threshold" id="playable-threshold" data-play="false" data-face="thoreau" data-reality="original" aria-labelledby="v3-title">
+ <div class="threshold-stage" id="thresholdStage">
+  <img class="threshold-background" id="thresholdStill" src="assets/threshold/threshold-original.jpg" alt="Original Blender-rendered liminal threshold installation, smoked mirror panels and glowing aperture" fetchpriority="high">
+  <canvas class="threshold-canvas" id="thresholdCanvas" tabindex="0" aria-label="Interactive 3D threshold. Use W A S D or arrow keys to move, drag to look, E near the aperture to switch reality, and Escape to exit."></canvas>
+  <div class="threshold-veil" aria-hidden="true"></div>
+  <div class="threshold-metadata"><span>OMNIA VANITAS STUDIOS / INTERACTIVE WORLD</span><b>CHANNEL&nbsp; <span id="thresholdReality">ORIGINAL</span></b></div>
+  <div class="threshold-copy"><h1 class="threshold-wordmark" id="v3-title">LIKENESS<span>: Second Hand</span></h1><p class="logline">Walk into the threshold. Choose a likeness. Change what looks back.</p><button class="threshold-enter" id="thresholdEnter" type="button">ENTER THE THRESHOLD <i aria-hidden="true">↗</i></button><p class="threshold-live" id="thresholdStatus" aria-live="polite">An original interactive installation. Enter to explore.</p></div>
+  <aside class="threshold-portrait" aria-label="Identity channel"><div class="threshold-portrait-top"><span>Likeness</span><span id="thresholdFaceIndex">01 / 10</span></div><a class="threshold-face-window" href="#identity" aria-label="Open the identity selector"><img id="thresholdFaceImg" src="assets/faces/thoreau.webp" alt="" loading="eager"></a><p id="thresholdFaceName" class="threshold-portrait-name">Thoreau</p><div class="threshold-face-ctrls"><button id="thresholdPrevFace" type="button" aria-label="Previous likeness">‹</button><button id="thresholdMirror" type="button" class="threshold-mirror" aria-pressed="false">Death / Mirror</button><button id="thresholdNextFace" type="button" aria-label="Next likeness">›</button></div><button class="threshold-reveal" id="thresholdReveal" type="button" hidden>Watch motion ↗</button></aside>
+  <div class="threshold-play-hud" aria-live="off"><span>THE THRESHOLD</span><p>WASD / arrows or touch controls · drag to look · E at the aperture</p><p id="thresholdDistance"></p><p id="thresholdGameStatus" role="status"></p></div>
+  <button class="threshold-exit" type="button" id="thresholdExit" hidden>Exit 3D ×</button>
+  <div class="threshold-controls" id="thresholdControls" hidden aria-label="Movement controls"><button class="threshold-step" type="button" data-step="1,0" aria-label="Walk forward">↑</button><button class="threshold-step" type="button" data-step="0,-1" aria-label="Strafe left">←</button><button class="threshold-step" type="button" data-step="-1,0" aria-label="Walk back">↓</button><button class="threshold-step" type="button" data-step="0,1" aria-label="Strafe right">→</button><button class="threshold-interact" type="button" id="thresholdInteract" disabled>Activate aperture</button></div>
+  <div class="threshold-bottom"><a href="#identity">Identity interface <span aria-hidden="true">↓</span></a><span class="smallprint">World study / original interactive proof</span><a href="#campaign">Campaign <span aria-hidden="true">↗</span></a></div>
+ </div>
+ <noscript><p>JavaScript enables the interactive threshold. The cinematic still and campaign artwork remain available.</p></noscript>
+</section>
 <section class="identity" id="identity" aria-labelledby="identity-heading" data-face="thoreau" data-reality="original">
 <div class="identity-inner">
 <div class="identity-mast"><strong>OVS / IDENTITY INTERFACE</strong><span class="identity-status">DELLWOOD MOTEL / ROOM 14</span></div>
-<div class="identity-intro"><h1 id="identity-heading">LIKENESS<span>: SECOND HAND</span></h1><p>Select or swipe through faces. Switch between original and mirror views, or enter the character archive.</p></div>
+<div class="identity-intro"><h2 id="identity-heading">The identity<span>interface</span></h2><p>Select or swipe through faces. Switch between original and mirror views, or enter the character archive.</p></div>
 <div class="identity-stage">
  <div class="identity-left"><div><p class="identity-kicker">Identity index</p><p class="identity-index"><span id="identityOrdinal" style="font:inherit;color:inherit;display:inline;margin:0">01</span><span> / 10 FACE RECORDS</span></p></div><div class="identity-signal" aria-hidden="true"><span>VISUAL SIGNAL</span><div class="wave" id="identityWave"></div></div><div class="identity-ruler"><span>DEMO / REEL</span><span>V001</span></div></div>
  <div class="identity-window" id="identityWindow"><div class="identity-window-top"><span>FACIAL STUDY</span><span>• <span id="identityReality">ORIGINAL</span></span></div><div class="identity-orbit" aria-hidden="true"></div><div class="identity-face-frame" id="identityFace" role="img" aria-label="Thoreau — supplied low-poly face illustration"><noscript><img src="assets/faces/thoreau.webp" alt="Thoreau"></noscript></div><div class="identity-ghost" aria-hidden="true"></div><div class="identity-reticle" aria-hidden="true"></div><span class="scan" aria-hidden="true"></span><div class="identity-window-bottom"><strong id="identityAsset">THOREAU</strong><span>DEMO / REEL.V001</span></div></div>

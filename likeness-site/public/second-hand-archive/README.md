@@ -39,3 +39,29 @@ are web-encoded full source compositions with source and derivative hashes in
 `identity-manifest.json`; the production book and unselected material are excluded.
 The Piper has no face card in this batch and remains accessible in the original
 11-entry archive. The interface is keyboard-accessible and observes reduced-motion.
+
+## V003 — The Threshold
+
+A full-bleed, original Blender-authored promotional installation opens the review
+experience. The native scene uses metre units, 146 authored mesh objects and
+14,904 evaluated triangles. Two actual Blender renders are the opening original
+and mirror states. A 169 KB compressed mesh stream feeds a real WebGL player
+after explicit Enter action, with bounded walk/look, keyboard and touch controls,
+aperture interaction, and the existing ten face channels driving interface
+and lighting. A reduced-motion preference disables decorative transitions.
+The scene is **not** the G02 Room 14 greybox, and the mirror aperture is not
+a canonical gameplay event. The original dossier, campaign, and supplied clips
+are kept; approved matching clips can be opened from the face channel without
+autoplaying audio or presenting Dark Beni's unmasked clip as the masked identity.
+
+Fonts are locally hosted OFL-licensed Bebas Neue, Cormorant Garamond italic and
+Space Grotesk, with the corresponding notices under `assets/threshold/fonts/`.
+The browser loads no font CDN.
+
+The Blender source, GLB, FBX and hashes are in
+`handoff/blender/threshold-v003/LKN_THRESHOLD_V003_INTERCHANGE.zip`.
+See `UNREAL_STAGING.md` there. Unreal import and a packaged build are not yet
+performed. Blender renders and lightweight browser lighting are distinct visual
+quality levels. Actual shader and geometry passed an offscreen Mesa GLES2 smoke
+test; full browser, mobile-device, integrated Next build and engine QA remain
+review gates. Higgsfield motion generation needs a separate credit approval.

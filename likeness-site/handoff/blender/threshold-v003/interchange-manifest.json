@@ -1,0 +1,25 @@
+{
+  "version": "V003",
+  "scope": "Original promotional threshold installation; noncanonical; not a Room 14 replacement",
+  "blender": "4.3.2",
+  "metric": true,
+  "triangles": 14904,
+  "meshObjects": 146,
+  "files": [
+    {
+      "name": "LKN_THRESHOLD_V003.blend",
+      "sha256": "ab7a403123ef4b7cc4b0184704ebeb3c097127adae4a93aca4fc862e9fc6dafb",
+      "bytes": 132137
+    },
+    {
+      "name": "LKN_THRESHOLD_V003.glb",
+      "sha256": "150a9c59f02312a251ec14e87f2a7e25d0c8f6c9dbdb440995d01b74edb0d7a4",
+      "bytes": 763396
+    },
+    {
+      "name": "LKN_THRESHOLD_V003.fbx",
+      "sha256": "bfb81bff0895d4691b9328983db6f1fa8d76941be84712fa4c6abeeedaa56988",
+      "bytes": 844156
+    }
+  ]
+}
