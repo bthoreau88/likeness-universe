@@ -65,3 +65,14 @@ performed. Blender renders and lightweight browser lighting are distinct visual
 quality levels. Actual shader and geometry passed an offscreen Mesa GLES2 smoke
 test; full browser, mobile-device, integrated Next build and engine QA remain
 review gates. Higgsfield motion generation needs a separate credit approval.
+
+### V004 — founder brand authority
+
+All eight supplied official marks are preserved as full-composition web
+encodes in `assets/brand/`. Their source names, source checksums and web-byte
+checksums are in `brand-manifest.json`. The primary split Second Hand title
+is the hero heading; the primary OVS mark appears in the header and footer.
+The alternate eye title, anatomical franchise art and the separate studio
+titles are available through the official artwork viewer. No logos were
+regenerated. The threshold's Blender geometry, character authority and game
+canon are unchanged.

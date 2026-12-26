@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="archive.css">
 <link rel="stylesheet" href="identity.css">
 <link rel="stylesheet" href="threshold-v3.css">
+<link rel="stylesheet" href="brand-v4.css">
 <script src="archive.js" defer></script>
 <script src="identity.js" defer></script>
 <script src="threshold-logic.js" defer></script>
@@ -17,7 +18,7 @@
 <body>
 <a class="skip" href="#playable-threshold">Skip to the threshold</a>
 <header class="topbar">
-<a class="brand" href="../" aria-label="Back to LIKENESS Universe"><span class="mark" aria-hidden="true">◈</span><span>OMNIA VANITAS<br>STUDIOS</span></a>
+<a class="brand" href="../" aria-label="Back to LIKENESS Universe"><span class="official-studio"><img src="assets/brand/ovs-primary.webp" alt="Omnia Vanitas Studios" width="1280" height="1280"></span></a>
 <nav aria-label="Archive navigation"><a href="#playable-threshold">Enter</a><a href="#identity">Identities</a><a href="#threshold">Threshold</a><a href="#archive">Archive</a><a href="#screening">Screening</a><a href="#campaign">Campaign</a></nav>
 <button class="sound" id="sound" aria-pressed="false" aria-label="Enable room ambience">Sound <span id="soundState">OFF</span></button>
 </header>
@@ -28,7 +29,7 @@
   <canvas class="threshold-canvas" id="thresholdCanvas" tabindex="0" aria-label="Interactive 3D threshold. Use W A S D or arrow keys to move, drag to look, E near the aperture to switch reality, and Escape to exit."></canvas>
   <div class="threshold-veil" aria-hidden="true"></div>
   <div class="threshold-metadata"><span>OMNIA VANITAS STUDIOS / INTERACTIVE WORLD</span><b>CHANNEL&nbsp; <span id="thresholdReality">ORIGINAL</span></b></div>
-  <div class="threshold-copy"><h1 class="threshold-wordmark" id="v3-title">LIKENESS<span>: Second Hand</span></h1><p class="logline">Walk into the threshold. Choose a likeness. Change what looks back.</p><button class="threshold-enter" id="thresholdEnter" type="button">ENTER THE THRESHOLD <i aria-hidden="true">↗</i></button><p class="threshold-live" id="thresholdStatus" aria-live="polite">An original interactive installation. Enter to explore.</p></div>
+  <div class="threshold-copy"><h1 class="threshold-wordmark official-title" id="v3-title"><img src="assets/brand/second-hand-primary.webp" alt="LIKENESS : SECOND HAND — An Unraveling by Thoreau" width="1536" height="854" fetchpriority="high"></h1><p class="logline">Walk into the threshold. Choose a likeness. Change what looks back.</p><button class="threshold-enter" id="thresholdEnter" type="button">ENTER THE THRESHOLD <i aria-hidden="true">↗</i></button><p class="threshold-live" id="thresholdStatus" aria-live="polite">An original interactive installation. Enter to explore.</p></div>
   <aside class="threshold-portrait" aria-label="Identity channel"><div class="threshold-portrait-top"><span>Likeness</span><span id="thresholdFaceIndex">01 / 10</span></div><a class="threshold-face-window" href="#identity" aria-label="Open the identity selector"><img id="thresholdFaceImg" src="assets/faces/thoreau.webp" alt="" loading="eager"></a><p id="thresholdFaceName" class="threshold-portrait-name">Thoreau</p><div class="threshold-face-ctrls"><button id="thresholdPrevFace" type="button" aria-label="Previous likeness">‹</button><button id="thresholdMirror" type="button" class="threshold-mirror" aria-pressed="false">Death / Mirror</button><button id="thresholdNextFace" type="button" aria-label="Next likeness">›</button></div><button class="threshold-reveal" id="thresholdReveal" type="button" hidden>Watch motion ↗</button></aside>
   <div class="threshold-play-hud" aria-live="off"><span>THE THRESHOLD</span><p>WASD / arrows or touch controls · drag to look · E at the aperture</p><p id="thresholdDistance"></p><p id="thresholdGameStatus" role="status"></p></div>
   <button class="threshold-exit" type="button" id="thresholdExit" hidden>Exit 3D ×</button>
@@ -95,9 +96,27 @@
 <button class="campaign-card" type="button" data-src="assets/campaign/inverted-motel.webp" data-title="Inverted motel"><img src="assets/campaign/inverted-motel.webp" alt="Inverted motel — promotional artwork" loading="lazy"><span>Inverted motel<b aria-hidden="true">↗</b></span></button>
 <button class="campaign-card" type="button" data-src="assets/campaign/winter.webp" data-title="Winter campaign"><img src="assets/campaign/winter.webp" alt="Winter campaign — promotional artwork" loading="lazy"><span>Winter campaign<b aria-hidden="true">↗</b></span></button>
 </div></div></section>
+<section class="brand-archive" id="official-artwork" aria-labelledby="official-artwork-title">
+<div class="brand-shell"><header class="brand-archive-head"><h2 id="official-artwork-title">Official artwork</h2><p>Title treatments and studio marks supplied by Omnia Vanitas Studios.</p></header>
+<div class="brand-spread">
+<button class="campaign-card brand-key" type="button" data-kind="brand" data-src="assets/brand/second-hand-primary.webp" data-title="LIKENESS : SECOND HAND"><img src="assets/brand/second-hand-primary.webp" alt="Official LIKENESS : SECOND HAND title, An Unraveling by Thoreau" loading="lazy"><span>Second Hand — primary title<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/second-hand-eye.webp" data-title="LIKENESS : SECOND HAND — red title"><img src="assets/brand/second-hand-eye.webp" alt="Official red Second Hand title over an eye" loading="lazy"><span>Second Hand — alternate title<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/likeness-universe.webp" data-title="LIKENESS UNIVERSE"><img src="assets/brand/likeness-universe.webp" alt="Official LIKENESS Universe anatomical title key art" loading="lazy"><span>Likeness Universe<b aria-hidden="true">↗</b></span></button>
+</div>
+<div class="brand-marks">
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/likeness-anatomical.webp" data-title="LIKENESS — anatomical mark"><img src="assets/brand/likeness-anatomical.webp" alt="Official anatomical Likeness mark" loading="lazy"><span>Likeness — anatomical mark<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/ovs-primary.webp" data-title="OVS — primary mark"><img src="assets/brand/ovs-primary.webp" alt="Official OVS rectangular skull mark and wordmark" loading="lazy"><span>OVS — primary mark<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/ovs-umbrella.webp" data-title="OVS — umbrella mark"><img src="assets/brand/ovs-umbrella.webp" alt="Official OVS umbrella and skull studio mark" loading="lazy"><span>OVS — umbrella mark<b aria-hidden="true">↗</b></span></button>
+</div>
+<h3 class="studio-projects">Other studio titles</h3>
+<div class="brand-other">
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/the-thirty.webp" data-title="THE THIRTY"><img src="assets/brand/the-thirty.webp" alt="Official The Thirty title artwork" loading="lazy"><span>The Thirty<b aria-hidden="true">↗</b></span></button>
+<button class="campaign-card" type="button" data-kind="brand" data-src="assets/brand/the-vigil.webp" data-title="THE VIGIL"><img src="assets/brand/the-vigil.webp" alt="Official The Vigil title artwork" loading="lazy"><span>The Vigil<b aria-hidden="true">↗</b></span></button>
+</div></div>
+</section>
 <section class="closing" aria-labelledby="closing-title"><div><p class="micro">DEATH / MIRROR</p><h2 id="closing-title">LOOK AGAIN.</h2><p>Return to the threshold and switch realities.</p></div><a class="outline" href="#threshold">Return to threshold ↑</a></section>
 </main>
-<footer><span>© 2026 OMNIA VANITAS STUDIOS</span><a href="../">LIKENESS UNIVERSE ↗</a></footer>
+<footer><a class="footer-studio" href="#official-artwork"><span class="official-studio"><img src="assets/brand/ovs-primary.webp" alt="Omnia Vanitas Studios — official artwork" width="1280" height="1280" loading="lazy"></span></a><span>© 2026 OMNIA VANITAS STUDIOS</span><a href="../">LIKENESS UNIVERSE ↗</a></footer>
 <dialog id="viewer" aria-labelledby="viewerTitle"><div class="dialog-top"><h2 id="viewerTitle">Artifact</h2><button id="closeDialog" aria-label="Close artifact viewer">×</button></div><div id="viewerBody"></div><p id="viewerNote" class="viewer-note"></p></dialog>
 <audio id="ambience" loop preload="none" src="../assets/audio/cue_00.wav"></audio>
 </body></html>

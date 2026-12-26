@@ -1,0 +1,109 @@
+{
+  "authority": "Founder-supplied official artwork, 2026-12-25; full composition retained, web encoding only.",
+  "assets": [
+    {
+      "name": "LIKENESS \u2014 anatomical mark",
+      "role": "franchise",
+      "source": "C962E923-0287-4EEC-B200-D10C13CA8CA6.jpeg",
+      "sourceSHA256": "21be0636dc2f168ab7123c78aa6003ccf8d87567880567e835ed4ee3840f92d3",
+      "asset": "assets/brand/likeness-anatomical.webp",
+      "sha256": "099a5168a3df1547fdac038460d069dec0d865ef3b185102fc29b238749488ed",
+      "sourceDimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 133204
+    },
+    {
+      "name": "Omnia Vanitas Studios \u2014 primary mark",
+      "role": "studio",
+      "source": "E38417D8-3CEE-40F6-97F2-86547528CF26.png",
+      "sourceSHA256": "e241c87ab01a15134021822370dd6d1e0dbb32ac6c8162e489ae95b9ae53be20",
+      "asset": "assets/brand/ovs-primary.webp",
+      "sha256": "628ad4aa99f45e52e1178ad34422b250b3137cb073f39a2b3c969d4351786ada",
+      "sourceDimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 25252
+    },
+    {
+      "name": "Omnia Vanitas Studios \u2014 umbrella mark",
+      "role": "studio",
+      "source": "40067A2B-A254-4EA8-AF68-FA8487382C29.png",
+      "sourceSHA256": "646abbb16767c509ba1a9e4b48f724cfbd5c9c79fea47f5abe23c7f30faa5eec",
+      "asset": "assets/brand/ovs-umbrella.webp",
+      "sha256": "8070c0efa514d117381871e80ff3dc2fed314ac3b467afc0becfc6cb9981b824",
+      "sourceDimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 25002
+    },
+    {
+      "name": "LIKENESS UNIVERSE \u2014 key art",
+      "role": "franchise",
+      "source": "C81D2408-3FD2-49BF-84CA-BB03183AF905.jpeg",
+      "sourceSHA256": "643045bc7c05cc386ecf669eb61d0fa7ef29862b2d70cd590c4c62b85caee064",
+      "asset": "assets/brand/likeness-universe.webp",
+      "sha256": "9dec0dda9d086eeb0ffcfd87d03b8927010de06811eadbf3785b4a4147898ee7",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 663
+      },
+      "bytes": 144246
+    },
+    {
+      "name": "LIKENESS : SECOND HAND \u2014 red title card",
+      "role": "alternate",
+      "source": "IMG_2620.jpeg",
+      "sourceSHA256": "b54638a32f49bbd16adacf3b91e84c314c3b4ef53b742c1a276787da3f426cd1",
+      "asset": "assets/brand/second-hand-eye.webp",
+      "sha256": "389a42c4cef32ec5b0d0c96b96e35f6f7fdd93dea3ade32d825fc70e7cf248c6",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 864
+      },
+      "bytes": 30470
+    },
+    {
+      "name": "THE THIRTY \u2014 official title artwork",
+      "role": "other-title",
+      "source": "CB7EDD08-D325-4F65-BF58-2815E0735A32.jpeg",
+      "sourceSHA256": "0c56e554b1c8ab63a9abf31e56b474644bba31b526f4e95d8fe171ee9d074dd9",
+      "asset": "assets/brand/the-thirty.webp",
+      "sha256": "101949ef61a644fcd14b18b4e0003fc4b04aa50c2c8a186b61c39934f58dbb80",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 642
+      },
+      "bytes": 56090
+    },
+    {
+      "name": "THE VIGIL \u2014 official title artwork",
+      "role": "other-title",
+      "source": "0FF26874-72D4-4174-A7D3-F8C0DF75CD9D.jpeg",
+      "sourceSHA256": "fe0871a2915f1ff1cd086ed033c778aa719e848c79a12b2814ae4aee70cff243",
+      "asset": "assets/brand/the-vigil.webp",
+      "sha256": "3849a664f7eba3869d67e797927c08805fdd9747223d1b05eac67b64e6013453",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 642
+      },
+      "bytes": 28248
+    },
+    {
+      "name": "LIKENESS : SECOND HAND \u2014 An Unraveling by Thoreau",
+      "role": "primary",
+      "source": "E5EBAA2C-FFBB-4DEB-B9F2-227C9A9F0921.jpeg",
+      "sourceSHA256": "b185e59d812d047aa327545397e49c051ba19788538d27300a525ba9ce7f5572",
+      "asset": "assets/brand/second-hand-primary.webp",
+      "sha256": "e13e554f916fb73af9b1626c14d6df7b23baad86f489fdfcad0c0dc215b5e42d",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 854
+      },
+      "bytes": 183728
+    }
+  ]
+}
