@@ -10,10 +10,12 @@
 <link rel="stylesheet" href="identity.css">
 <link rel="stylesheet" href="threshold-v3.css">
 <link rel="stylesheet" href="brand-v4.css">
+<link rel="stylesheet" href="cinematic-v4.css">
 <script src="archive.js" defer></script>
 <script src="identity.js" defer></script>
 <script src="threshold-logic.js" defer></script>
 <script src="threshold-v3.js" defer></script>
+<script src="cinematic-v4.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#playable-threshold">Skip to the threshold</a>
@@ -26,10 +28,11 @@
 <section class="playable-threshold" id="playable-threshold" data-play="false" data-face="thoreau" data-reality="original" aria-labelledby="v3-title">
  <div class="threshold-stage" id="thresholdStage">
   <img class="threshold-background" id="thresholdStill" src="assets/threshold/threshold-original.jpg" alt="Original Blender-rendered liminal threshold installation, smoked mirror panels and glowing aperture" fetchpriority="high">
+  <video class="threshold-cinematic" id="thresholdFilm" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   <canvas class="threshold-canvas" id="thresholdCanvas" tabindex="0" aria-label="Interactive 3D threshold. Use W A S D or arrow keys to move, drag to look, E near the aperture to switch reality, and Escape to exit."></canvas>
   <div class="threshold-veil" aria-hidden="true"></div>
   <div class="threshold-metadata"><span>OMNIA VANITAS STUDIOS / INTERACTIVE WORLD</span><b>CHANNEL&nbsp; <span id="thresholdReality">ORIGINAL</span></b></div>
-  <div class="threshold-copy"><h1 class="threshold-wordmark official-title" id="v3-title"><img src="assets/brand/second-hand-primary.webp" alt="LIKENESS : SECOND HAND — An Unraveling by Thoreau" width="1536" height="854" fetchpriority="high"></h1><p class="logline">Walk into the threshold. Choose a likeness. Change what looks back.</p><button class="threshold-enter" id="thresholdEnter" type="button">ENTER THE THRESHOLD <i aria-hidden="true">↗</i></button><p class="threshold-live" id="thresholdStatus" aria-live="polite">An original interactive installation. Enter to explore.</p></div>
+  <div class="threshold-copy"><h1 class="threshold-wordmark official-title" id="v3-title"><img src="assets/brand/second-hand-primary.webp" alt="LIKENESS : SECOND HAND — An Unraveling by Thoreau" width="1536" height="854" fetchpriority="high"></h1><p class="logline">Walk into the threshold. Choose a likeness. Change what looks back.</p><button class="threshold-enter" id="thresholdEnter" type="button">ENTER THE THRESHOLD <i aria-hidden="true">↗</i></button><button id="thresholdFilmToggle" class="cinematic-toggle" type="button" aria-pressed="false" hidden>Play entrance film <span aria-hidden="true">▶</span></button><p class="threshold-live" id="thresholdStatus" aria-live="polite">An original interactive installation. Enter to explore.</p></div>
   <aside class="threshold-portrait" aria-label="Identity channel"><div class="threshold-portrait-top"><span>Likeness</span><span id="thresholdFaceIndex">01 / 10</span></div><a class="threshold-face-window" href="#identity" aria-label="Open the identity selector"><img id="thresholdFaceImg" src="assets/faces/thoreau.webp" alt="" loading="eager"></a><p id="thresholdFaceName" class="threshold-portrait-name">Thoreau</p><div class="threshold-face-ctrls"><button id="thresholdPrevFace" type="button" aria-label="Previous likeness">‹</button><button id="thresholdMirror" type="button" class="threshold-mirror" aria-pressed="false">Death / Mirror</button><button id="thresholdNextFace" type="button" aria-label="Next likeness">›</button></div><button class="threshold-reveal" id="thresholdReveal" type="button" hidden>Watch motion ↗</button></aside>
   <div class="threshold-play-hud" aria-live="off"><span>THE THRESHOLD</span><p>WASD / arrows or touch controls · drag to look · E at the aperture</p><p id="thresholdDistance"></p><p id="thresholdGameStatus" role="status"></p></div>
   <button class="threshold-exit" type="button" id="thresholdExit" hidden>Exit 3D ×</button>
@@ -85,6 +88,13 @@
 <section class="screening" id="screening" aria-labelledby="screening-title">
 <div class="section-head"><div><p class="micro">MOTION STUDIES / DOOR REVEALS</p><h2 id="screening-title">THE OTHER<br>SIDE<span>.</span></h2></div><p>Seven supplied door-reveal studies. Open any frame to view the original short motion clip. Campaign variants are labeled separately.</p></div>
 <div id="screeningGrid" class="screening-grid"></div>
+<div class="cinematic-plates" aria-labelledby="plates-heading">
+<header><h3 id="plates-heading">Threshold motion studies</h3><p>Three silent cinematic studies derived from the original Blender installation. Select a film to play it.</p></header>
+<div class="plate-grid">
+<figure><video controls muted playsinline preload="none" poster="assets/plates/approach.webp" aria-label="Threshold approach — silent cinematic plate"><source src="assets/plates/approach.mp4" type="video/mp4"></video><figcaption>Threshold approach</figcaption></figure>
+<figure><video controls muted playsinline preload="none" poster="assets/plates/reflection.webp" aria-label="Reflection study — silent cinematic plate"><source src="assets/plates/reflection.mp4" type="video/mp4"></video><figcaption>Reflection study</figcaption></figure>
+<figure><video controls muted playsinline preload="none" poster="assets/plates/aperture.webp" aria-label="Signal aperture — silent cinematic plate"><source src="assets/plates/aperture.mp4" type="video/mp4"></video><figcaption>Signal aperture</figcaption></figure>
+</div></div>
 </section>
 <section class="campaign-archive" id="campaign" aria-labelledby="campaign-title"><div class="campaign-inner"><div class="section-head"><div><p class="micro">LIKENESS : SECOND HAND / PROMOTIONAL COLLECTION</p><h2 id="campaign-title">THE<br>CAMPAIGN<span>.</span></h2></div><p>Posters, trailer artwork and key art from the production-book promotional collection. Select an image to view it in full.</p></div><div class="campaign-grid">
 <button class="campaign-card" type="button" data-src="assets/campaign/crosswalk.webp" data-title="Crosswalk"><img src="assets/campaign/crosswalk.webp" alt="Crosswalk — promotional artwork" loading="lazy"><span>Crosswalk<b aria-hidden="true">↗</b></span></button>

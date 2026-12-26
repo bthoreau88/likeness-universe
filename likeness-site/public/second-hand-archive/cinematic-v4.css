@@ -1,0 +1,17 @@
+.threshold-cinematic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 54%;z-index:-2;pointer-events:none;opacity:0;filter:brightness(.8) saturate(.83);transition:opacity .48s}
+.playable-threshold[data-film=playing][data-play=false][data-reality=original] .threshold-cinematic{opacity:1}
+.cinematic-toggle{display:inline-flex;gap:12px;align-items:center;margin:13px 0 0 0;padding:8px 11px;border:1px solid var(--world-edge);color:var(--world-paper);font:400 11px/1.2 OVS Interface,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#101815b8;vertical-align:middle}
+.cinematic-toggle span{color:var(--panel-accent)}
+.cinematic-toggle:hover{border-color:var(--panel-accent);color:white}
+.cinematic-toggle[aria-pressed=true]{border-color:var(--panel-accent)}
+.playable-threshold[data-reality=mirror] .cinematic-toggle,.playable-threshold[data-play=true] .cinematic-toggle{display:none}
+.cinematic-plates{max-width:1472px;margin:70px auto 0;border-top:1px solid #67715a;padding-top:25px}
+.cinematic-plates header{display:flex;gap:15px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.cinematic-plates h3{font:400 clamp(31px,5vw,67px)/.9 OVS Display,sans-serif;text-transform:uppercase;letter-spacing:.025em}
+.cinematic-plates header p{max-width:40ch;color:#c0c9b9;font-size:13px}
+.plate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.plate-grid figure{min-width:0;margin:0;border-bottom:1px solid #67715a}
+.plate-grid video{display:block;aspect-ratio:16/9;width:100%;height:auto;background:#000;object-fit:contain}
+.plate-grid figcaption{font:400 13px/1.4 OVS Interface,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:13px 0;color:#d8d5bd}
+@media(max-width:560px){.threshold-cinematic{object-position:54% center}.cinematic-plates{margin-top:35px}.cinematic-plates header{display:block}.cinematic-plates header p{margin-top:11px}.plate-grid{grid-template-columns:1fr;gap:22px}.cinematic-toggle{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.threshold-cinematic{transition:none}}

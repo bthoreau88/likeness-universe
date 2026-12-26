@@ -76,3 +76,15 @@ The alternate eye title, anatomical franchise art and the separate studio
 titles are available through the official artwork viewer. No logos were
 regenerated. The threshold's Blender geometry, character authority and game
 canon are unchanged.
+
+### V004 — cinematic motion integration
+
+Three Higgsfield Seedance 2.6 silent 5-second source takes were generated
+from the original Blender frame at the authorized total quote of 105
+credits, with no paid retries. The original threshold dolly performs one
+muted entrance pass (unless reduced motion or data saver is requested);
+stop/replay remains available. Switching reality or entering WebGL stops it.
+The reflection and aperture shots are independent native-control screening
+studies, not simulated game mechanics. All three are local optimized H.264
+assets and poster frames; `cinematic-manifest.json` records provenance.
+The native WebGL threshold remains independent of video playback.

@@ -1,0 +1,56 @@
+{
+  "authority": "Three founder-authorized silent takes anchored to original Blender frame. Frame-sample QC. Reflection study only; no claim of verified mirror-delay effect.",
+  "assets": [
+    {
+      "label": "Threshold approach",
+      "role": "hero-original-and-screening",
+      "sourceSHA256": "5d04b5672c41656785adb03b2786a78da3e02bfa36ac579a6e050999ccef235c",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "model": "Seedance 2.6",
+      "durationSeconds": 5.041667,
+      "webWidth": 960,
+      "webHeight": 540,
+      "video": "assets/plates/approach.mp4",
+      "videoSHA256": "e16c1d6ba732de8c88c827a860a7adb7b44b2cfaa1588c78442a453a3afb717d",
+      "videoBytes": 250362,
+      "poster": "assets/plates/approach.webp",
+      "posterSHA256": "6344f8ddb32a8c9b64130a441ef868ecf2cde8212baa615ca81f2bfad1fe78e9",
+      "audio": false
+    },
+    {
+      "label": "Reflection study",
+      "role": "screening-only",
+      "sourceSHA256": "5b7699928419a52b6434aef3ec3219e740f00cea6fffe627a56d95e05b003bd7",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "model": "Seedance 2.6",
+      "durationSeconds": 5.041667,
+      "webWidth": 960,
+      "webHeight": 540,
+      "video": "assets/plates/reflection.mp4",
+      "videoSHA256": "a82a8941c257ef2adfa4a9fad922805d0a35950ffa5ea8ad28f1e1de2c8a174d",
+      "videoBytes": 114389,
+      "poster": "assets/plates/reflection.webp",
+      "posterSHA256": "45a25d8017c67c823a61755af3a9766c80aaa69630935f319f9c0395b7d20269",
+      "audio": false
+    },
+    {
+      "label": "Signal aperture",
+      "role": "screening-only",
+      "sourceSHA256": "dac1fb69eb88ca26d7bb25f7355413c7a649ceefc61c7b07f6ea0e761ad4c556",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "model": "Seedance 2.6",
+      "durationSeconds": 5.041667,
+      "webWidth": 960,
+      "webHeight": 540,
+      "video": "assets/plates/aperture.mp4",
+      "videoSHA256": "5c54a6acef5f7f37f27e65ed519df1bff33937f1ed2f4393e65711edfc8b653a",
+      "videoBytes": 332588,
+      "poster": "assets/plates/aperture.webp",
+      "posterSHA256": "3039cb2b86dab737dd66f859ea7ee29696d710167467e9823edc2dff4699a2da",
+      "audio": false
+    }
+  ]
+}
