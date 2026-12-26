@@ -1,0 +1,79 @@
+/* Identity-responsive theatrical field. Artwork itself retains its original pixels. */
+.playable-threshold,.identity{--field-accent:#c49c70}
+.world-field{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.identity-field{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:multiply}
+.world-mode{font:400 11px/1.3 OVS Interface,sans-serif;letter-spacing:.18em;color:var(--field-accent);text-transform:uppercase}
+.threshold-portrait{border-top-color:var(--field-accent);padding:12px 0 10px;gap:8px}
+.threshold-portrait-top{color:#d7ddcb}
+.threshold-portrait .world-mode{margin-top:1px}
+.world-actions{display:flex;flex-direction:column;gap:6px}
+.world-action,.world-pair{display:block;width:100%;min-height:42px;padding:8px 10px;color:#e7e2cd;font:400 11px/1.4 OVS Interface,sans-serif;letter-spacing:.065em;text-transform:uppercase;text-align:left;background:#080f0ccf;border:1px solid var(--field-accent);transition:background-color .28s,border-color .28s}
+.world-pair{border-color:#c7bdb073;color:#f1e4cd;font-size:10px}
+.world-action:hover,.world-pair:hover{background:#24332c;color:white}
+.world-action:focus-visible,.world-pair:focus-visible{outline:2px solid #efdec0;outline-offset:3px}
+.world-actions button[hidden],.identity-controls button[hidden]{display:none}
+.world-identity-mode{margin-top:15px;border-left:2px solid var(--field-accent);padding-left:12px}
+.world-identity-mode strong{font:400 13px/1.3 OVS Interface,sans-serif;letter-spacing:.14em;color:var(--field-accent)}
+.world-identity-mode p{font-size:12px;line-height:1.5;color:var(--i-muted);margin-top:5px}
+.identity-controls .world-action{background:#101714;border-color:var(--field-accent);color:#e1dacc;font-weight:400}
+.identity-controls .world-action:hover{background:var(--i-accent);color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.threshold-face-window{transition:clip-path .55s,background .6s,filter .5s}
+.threshold-face-window .threshold-echo{display:none}
+.playable-threshold[data-world=echo] #thresholdFaceImg{transform:translate(calc(-50% + var(--face-x,0px)),calc(-50% + var(--face-y,0px)))}
+.playable-threshold[data-world=echo] .threshold-face-window .threshold-echo{display:block;opacity:.36;mix-blend-mode:multiply;transform:translate(calc(-50% + var(--echo-x,0px)),calc(-50% + var(--echo-y,0px)));filter:contrast(.9);pointer-events:none}
+.playable-threshold[data-world=echo] .threshold-face-window:before{background:linear-gradient(90deg,transparent 34%,#152e2e25 35% 37%,transparent 38%);border:1px solid #34584988}
+.playable-threshold[data-world=echo] .threshold-portrait{border-left:1px dashed var(--field-accent);padding-left:8px}
+.playable-threshold[data-world=resonance] .threshold-face-window{clip-path:ellipse(48% 49%);background:#b7a7bf}
+.playable-threshold[data-world=resonance] .world-action{border-radius:25px;text-align:center}
+.playable-threshold[data-world=resonance][data-signal=active] .threshold-portrait{animation:world-breathe 1.8s ease-in-out 1}
+.playable-threshold[data-world=blade] .threshold-face-window{clip-path:polygon(13% 0,100% 0,87% 100%,0 100%);background:#b8c8c6}
+.playable-threshold[data-world=blade] .world-action{border-left:5px solid var(--field-accent)}
+.playable-threshold[data-world=blade][data-signal=active] .threshold-face-window{animation:world-shutter 1.2s cubic-bezier(.2,.8,.2,1) 1}
+.playable-threshold[data-world=lattice] .threshold-face-window{clip-path:polygon(18% 0,82% 0,100% 18%,100% 82%,82% 100%,18% 100%,0 82%,0 18%);background:#d0c2a2}
+.playable-threshold[data-world=lattice] .world-action{border-style:double;border-width:3px}
+.playable-threshold[data-world=orbit] .threshold-face-window{clip-path:ellipse(49% 50%);background:#d0c0a9}
+.playable-threshold[data-world=inverse] .threshold-face-window{clip-path:polygon(12% 0,88% 0,100% 24%,91% 86%,50% 100%,9% 86%,0 24%);background:#9c817c}
+.playable-threshold[data-world=inverse] .world-action{background:#341614;border-color:#cf7e67}
+.playable-threshold[data-world=offset] .threshold-face-window{clip-path:polygon(0 0,93% 0,100% 10%,100% 100%,0 94%);background:#c0b2a3}
+.playable-threshold[data-world=fracture] .threshold-face-window{clip-path:polygon(0 6%,51% 0,100% 8%,97% 65%,100% 100%,0 94%);background:#c4baa3}
+.playable-threshold[data-world=lens] .threshold-face-window{clip-path:polygon(9% 0,91% 0,100% 20%,100% 80%,91% 100%,9% 100%,0 80%,0 20%);background:#aaa79b}
+.playable-threshold[data-world=split] .threshold-face-window{clip-path:polygon(0 0,94% 0,100% 7%,100% 100%,6% 100%,0 93%)}
+.playable-threshold[data-world=echo] .threshold-background{filter:brightness(.78) saturate(.64)}
+.playable-threshold[data-world=resonance] .threshold-background{filter:brightness(.73) saturate(.77) hue-rotate(17deg)}
+.playable-threshold[data-world=blade] .threshold-background{filter:brightness(.8) saturate(.75) hue-rotate(11deg)}
+.playable-threshold[data-world=lattice] .threshold-background{filter:brightness(.78) saturate(.85)}
+.playable-threshold[data-world=inverse] .threshold-background{filter:brightness(.72) saturate(.94)}
+.identity[data-world=blade] .identity-window{background:#c5d3d1}
+.identity[data-world=lattice] .identity-window{background:#d3c8ad}
+.identity[data-world=resonance] .identity-window{background:#c6bdce}
+.identity[data-world=echo] .identity-window{background:#c4cec9}
+.identity[data-world=inverse] .identity-window{background:#c7a9a0}
+.identity[data-world=orbit] .identity-window{background:#d4c5a9}
+.identity[data-world=resonance] .identity-controls .world-action{border-radius:24px;justify-content:center}
+.identity[data-world=blade] .identity-controls .world-action{border-left:5px solid var(--field-accent)}
+.identity[data-world=lattice] .identity-controls .world-action{border-style:double;border-width:3px}
+@keyframes world-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.023)}}
+@keyframes world-shutter{0%,100%{clip-path:polygon(13% 0,100% 0,87% 100%,0 100%)}48%{clip-path:polygon(29% 0,100% 0,71% 100%,0 100%)}}
+.playable-threshold[data-play=true] .threshold-portrait .world-action,.playable-threshold[data-play=true] .threshold-portrait .world-pair{font-size:10px;letter-spacing:0;min-height:38px}
+@media(max-width:560px){
+ .threshold-portrait{grid-template-rows:auto auto auto auto auto;gap:5px 9px;align-items:start}
+ .threshold-face-window{grid-row:1/5;height:168px}
+ .threshold-portrait .world-mode{grid-column:2;grid-row:3;font-size:9px}
+ .threshold-face-ctrls{grid-row:4}
+ .world-actions{grid-column:1/-1;grid-row:5;display:grid;grid-template-columns:1fr}
+ .world-actions:has(.world-pair:not([hidden])){grid-template-columns:1fr 1fr}
+ .threshold-reveal{grid-column:1/-1;grid-row:6}
+ .threshold-portrait .world-action,.threshold-portrait .world-pair{font-size:10px;min-height:42px}
+ .threshold-copy .threshold-enter{display:flex}
+ .playable-threshold[data-play=true] .threshold-portrait{width:116px;right:13px;top:106px}
+ .playable-threshold[data-play=true] .world-actions{display:flex}
+ .playable-threshold[data-play=true] .threshold-portrait .world-mode{font-size:8px}
+ .world-identity-mode{margin-top:8px;padding-left:7px}
+ .world-identity-mode strong{font-size:10px;letter-spacing:.06em}
+ .world-identity-mode p{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.world-field,.identity-field,.world-action,.world-pair{transition:none!important;animation:none!important}.playable-threshold .threshold-echo{display:none!important}}
+
+.identity[data-signal=held] .world-identity-mode,.playable-threshold[data-signal=held] .world-action{box-shadow:inset 3px 0 var(--field-accent)}
+@media(prefers-reduced-motion:reduce){.playable-threshold[data-world=echo] #thresholdFaceImg{transform:translate(-50%,-50%)}}

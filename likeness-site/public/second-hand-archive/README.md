@@ -88,3 +88,14 @@ The reflection and aperture shots are independent native-control screening
 studies, not simulated game mechanics. All three are local optimized H.264
 assets and poster frames; `cinematic-manifest.json` records provenance.
 The native WebGL threshold remains independent of video playback.
+
+### V005 — identity-responsive world
+
+The original likenesses now select ten distinct interface fields, signal pulses,
+portrait apertures and real-time WebGL lighting states. Beni and Dark Beni
+share an explicit two-way reality control; the Mimic echoes pointer history
+420 ms later. The signal action also works with touch and keyboard; reduced
+motion uses a held static response. All original source imagery, official
+marks, cinematic takes and Blender mesh bytes are unchanged. This is an
+interaction design proof, not new story canon or an Unreal build.
+See the V005 production receipt for the verification scope and remaining gates.
